@@ -425,7 +425,8 @@ _NO_CACHE_ACCELERATION = {
     "Pi0Pipeline",
     "Pi05Pipeline",
     "LingBotWorldCausalDMDPipeline",
-    # Cache-DiT has not been validated with the model-local FlexAttention mask.
+    # Cache-DiT has not been validated with the model-local FlexAttention mask;
+    # SeaCache is supported through its explicit enabler.
     "Cosmos3MultiviewPipeline",
 }
 

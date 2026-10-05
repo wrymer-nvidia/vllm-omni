@@ -30,6 +30,7 @@ from vllm_omni.diffusion.cache.prompt_embed_cache import (
     install_prompt_embed_cache,
     resolve_prompt_embed_cache_config,
 )
+from vllm_omni.diffusion.cache.seacache.backend import CUSTOM_SEACACHE_ENABLERS
 from vllm_omni.diffusion.cache.selector import get_cache_backend
 from vllm_omni.diffusion.cancellation import check_request_cancellation, request_cancellation_scope
 from vllm_omni.diffusion.compile import regionally_compile
@@ -415,7 +416,12 @@ class DiffusionModelRunner(DiffusionStagePayloadMixin):
         self.cache_backend = get_cache_backend(self.od_config.cache_backend, self.od_config.cache_config)
 
         if self.cache_backend is not None:
-            if self.od_config.model_class_name in _NO_CACHE_ACCELERATION:
+            # An explicit SeaCache enabler overrides the generic opt-out.
+            sea_cache_enabled = (
+                self.od_config.cache_backend == "sea_cache"
+                and self.od_config.model_class_name in CUSTOM_SEACACHE_ENABLERS
+            )
+            if self.od_config.model_class_name in _NO_CACHE_ACCELERATION and not sea_cache_enabled:
                 logger.warning(
                     "Cache backend '%s' is not supported for %s; disabling cache acceleration.",
                     self.od_config.cache_backend,

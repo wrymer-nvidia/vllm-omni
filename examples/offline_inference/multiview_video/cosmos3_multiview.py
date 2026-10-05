@@ -24,6 +24,11 @@ Usage examples (run from the repository root):
         --model /models/cosmos3-multiview --input request.json \
         --tensor-parallel-size 2
 
+    # SeaCache step caching
+    python examples/offline_inference/multiview_video/cosmos3_multiview.py \
+        --model /models/cosmos3-multiview --input request.json \
+        --cache-backend sea_cache
+
 CP uses strict Ulysses. HSDP and TP cannot be combined.
 """
 
@@ -611,6 +616,12 @@ def main() -> None:
     parser.add_argument("--hsdp-replicate-size", type=int, default=1)
     parser.add_argument("--enforce-eager", action="store_true", help="Disable regional transformer compilation")
     parser.add_argument(
+        "--cache-backend",
+        choices=("sea_cache",),
+        default=None,
+        help="Step-caching backend for the transformer (default: none)",
+    )
+    parser.add_argument(
         "--no-guardrails",
         action="store_true",
         help=(
@@ -648,6 +659,7 @@ def main() -> None:
         parallel_config=parallel_config,
         diffusion_compile_granularity="regional",
         diffusion_compile_dynamic=False,
+        cache_backend=args.cache_backend,
         **omni_kwargs,
     )
 

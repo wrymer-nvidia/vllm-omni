@@ -4,6 +4,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from dataclasses import replace
 from typing import Any
 
@@ -268,7 +269,7 @@ class Cosmos3MultiviewVFMTransformer(Cosmos3VFMTransformer):
             embeddings.append(hidden)
         return torch.cat(embeddings, dim=1)
 
-    def _forward_packed(
+    def _prepare_packed(
         self,
         hidden_states: torch.Tensor,
         timestep: torch.Tensor,
@@ -283,11 +284,14 @@ class Cosmos3MultiviewVFMTransformer(Cosmos3VFMTransformer):
         rig_view_ids: torch.Tensor | None = None,
         lidar_condition_frames: int = 0,
         **kwargs,
-    ) -> torch.Tensor:
-        """Pack sensor-specific embeddings around the base transformer's shared GEN execution.
+    ) -> tuple[tuple[MaskItem, ...], list[torch.Tensor], MultiviewAttentionContext, Callable[[], torch.Tensor]]:
+        """Validate a packed request and build everything the GEN stack needs.
 
         Captions arrive compacted from the pipeline with host-side lengths;
         no text-mask reduction or device-to-host synchronization is needed here.
+        Returns the stream items, their latents, the attention context, and a
+        callable producing the packed embedding, so callers can pass it to the
+        stack as a temporary.
         """
         if kwargs.get("action_latents") is not None or kwargs.get("sound_latents") is not None:
             raise ValueError("Multiview generation cannot be combined with action or sound.")
@@ -375,42 +379,54 @@ class Cosmos3MultiviewVFMTransformer(Cosmos3VFMTransformer):
                 fa_version=self._maskless_fa_version,
             )
 
-        with self._offload_context("generator"):
-            streams = []
+        streams = []
+        if has_control:
+            streams.append(control_latents[0])
+        streams.append(camera)
+        if len(targets) == 2:
+            if self.lidar_config is None:
+                raise ValueError("Joint requests require a checkpoint with LiDAR projections.")
             if has_control:
-                streams.append(control_latents[0])
-            streams.append(camera)
-            if len(targets) == 2:
-                if self.lidar_config is None:
-                    raise ValueError("Joint requests require a checkpoint with LiDAR projections.")
-                if has_control:
-                    if lidar_control_latents is None:
-                        raise ValueError("Joint transfer requires LiDAR control latents.")
-                    streams.append(lidar_control_latents)
-                streams.append(targets[1])
-            if len(streams) != len(items):
-                raise ValueError("Packed stream boundaries do not match the camera/LiDAR inputs.")
+                if lidar_control_latents is None:
+                    raise ValueError("Joint transfer requires LiDAR control latents.")
+                streams.append(lidar_control_latents)
+            streams.append(targets[1])
+        if len(streams) != len(items):
+            raise ValueError("Packed stream boundaries do not match the camera/LiDAR inputs.")
+
+        def embed() -> torch.Tensor:
+            return self._embed_packed_streams(
+                items, streams, timestep, camera, noisy_frame_mask, rig_view_ids, lidar_condition_frames
+            )
+
+        return items, streams, context, embed
+
+    def _project_packed(
+        self, hidden: torch.Tensor, items: tuple[MaskItem, ...], streams: list[torch.Tensor]
+    ) -> torch.Tensor:
+        """Project GEN-stack outputs of the target streams back to packed latents."""
+        outputs = []
+        for item, latent, part in zip(
+            items, streams, hidden.split([item.num_tokens for item in items], dim=1), strict=True
+        ):
+            if item.is_control:
+                continue
+            if item.is_lidar:
+                projected = self.lidar_proj_out(self.norm_moe_gen(part))
+            else:
+                projected = self._project_video_tokens(part)
+            patch = self.lidar_patch_hw if item.is_lidar else self.latent_patch_size
+            outputs.append(unpatchify_sensor(projected, tuple(latent.shape[1:]), patch))
+        return pack_state(outputs)
+
+    def _forward_packed(self, *args, **kwargs) -> torch.Tensor:
+        """Pack sensor-specific embeddings around the base transformer's shared GEN execution."""
+        items, streams, context, embed = self._prepare_packed(*args, **kwargs)
+        with self._offload_context("generator"):
             # Pass a temporary: retaining the packed embedding in this frame
             # would keep it alive after SP sharding and throughout every layer.
-            hidden = self._run_gen_layers(
-                self._embed_packed_streams(
-                    items, streams, timestep, camera, noisy_frame_mask, rig_view_ids, lidar_condition_frames
-                ),
-                multiview_layout=context,
-            )
-            outputs = []
-            for item, latent, part in zip(
-                items, streams, hidden.split([item.num_tokens for item in items], dim=1), strict=True
-            ):
-                if item.is_control:
-                    continue
-                if item.is_lidar:
-                    projected = self.lidar_proj_out(self.norm_moe_gen(part))
-                else:
-                    projected = self._project_video_tokens(part)
-                patch = self.lidar_patch_hw if item.is_lidar else self.latent_patch_size
-                outputs.append(unpatchify_sensor(projected, tuple(latent.shape[1:]), patch))
-            return pack_state(outputs)
+            hidden = self._run_gen_layers(embed(), multiview_layout=context)
+            return self._project_packed(hidden, items, streams)
 
     def forward(
         self,

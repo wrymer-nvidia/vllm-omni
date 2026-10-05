@@ -633,3 +633,49 @@ def test_shared_config_defaults() -> None:
     assert config.sea_residual_order == 1
     assert config.sea_max_consecutive_cached == 2
     assert config.sea_power_exp == 3.0
+
+
+def test_multiview_extractor_wraps_packed_phases(monkeypatch: pytest.MonkeyPatch) -> None:
+    from vllm_omni.diffusion.cache.teacache import extractors
+    from vllm_omni.diffusion.models.cosmos3.transformer_cosmos3_multiview import Cosmos3MultiviewVFMTransformer
+
+    assert get_extractor(Cosmos3MultiviewVFMTransformer) is extractors.extract_cosmos3_multiview_context
+    items = (
+        SimpleNamespace(is_control=True, is_lidar=False),
+        SimpleNamespace(is_control=False, is_lidar=False),
+        SimpleNamespace(is_control=False, is_lidar=True),
+    )
+    streams = [_latent(0.5), _latent(1.0), torch.ones(1, 3, 4)]
+    layout = object()
+
+    class TinyMultiview(torch.nn.Module):
+        _offload_context = staticmethod(lambda name: nullcontext())
+
+        def _prepare_packed(self, hidden_states, timestep, *, multiview_layout, **kwargs):
+            assert multiview_layout is layout
+            return items, streams, "attention", lambda: hidden_states + 1
+
+        def _run_gen_layers(self, hidden, *, multiview_layout):
+            assert multiview_layout == "attention"
+            return hidden * 2
+
+        def _project_packed(self, hidden, packed_items, packed_streams):
+            assert packed_items is items and packed_streams is streams
+            return hidden - 3
+
+    model = TinyMultiview()
+    noisy_mask = torch.ones(1, 1, 2, 1, 1)
+    ctx = extractors.extract_cosmos3_multiview_context(
+        model, torch.zeros(1, 4), torch.ones(1), multiview_layout=layout, noisy_frame_mask=noisy_mask
+    )
+    output = ctx.postprocess(ctx.run_transformer_blocks()[0])
+    assert torch.equal(output, torch.full((1, 4), -1.0))
+    assert torch.equal(ctx.hidden_states, torch.ones(1, 4))
+    assert ctx.extra_states["sea_cache_latents"] == streams[:2]
+    assert ctx.extra_states["sea_cache_noisy_frame_mask"] is noisy_mask
+
+    # Non-packed calls keep the single-view Cosmos3 extractor.
+    calls = []
+    monkeypatch.setattr(extractors, "extract_cosmos3_context", lambda *args, **kwargs: calls.append(kwargs) or "base")
+    assert extractors.extract_cosmos3_multiview_context(model, fps=1.0) == "base"
+    assert calls == [{"fps": 1.0}]

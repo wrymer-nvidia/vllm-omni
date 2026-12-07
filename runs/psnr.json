@@ -1,0 +1,142 @@
+[
+ {
+  "ref": "main-off",
+  "other": "head-off",
+  "same_file": true,
+  "sha": [
+   "028a09997984",
+   "028a09997984"
+  ],
+  "frames": 603,
+  "psnr_db": null,
+  "psnr_per_camera_db": [
+   null,
+   null,
+   null
+  ],
+  "max_abs_diff": 0,
+  "note": "identical files; PSNR undefined"
+ },
+ {
+  "ref": "main-off",
+  "other": "main-off-start2",
+  "same_file": true,
+  "sha": [
+   "028a09997984",
+   "028a09997984"
+  ],
+  "frames": 603,
+  "psnr_db": null,
+  "psnr_per_camera_db": [
+   null,
+   null,
+   null
+  ],
+  "max_abs_diff": 0,
+  "note": "identical files; PSNR undefined"
+ },
+ {
+  "ref": "head-off",
+  "other": "head-off-start2",
+  "same_file": true,
+  "sha": [
+   "028a09997984",
+   "028a09997984"
+  ],
+  "frames": 603,
+  "psnr_db": null,
+  "psnr_per_camera_db": [
+   null,
+   null,
+   null
+  ],
+  "max_abs_diff": 0,
+  "note": "identical files; PSNR undefined"
+ },
+ {
+  "ref": "head-off",
+  "other": "head-sea",
+  "same_file": false,
+  "sha": [
+   "028a09997984",
+   "197787e6c875"
+  ],
+  "frames": 603,
+  "psnr_db": 24.85,
+  "psnr_per_camera_db": [
+   25.3,
+   26.37,
+   23.4
+  ],
+  "max_abs_diff": 249
+ },
+ {
+  "ref": "head-off",
+  "other": "cfgp-off",
+  "same_file": true,
+  "sha": [
+   "028a09997984",
+   "028a09997984"
+  ],
+  "frames": 603,
+  "psnr_db": null,
+  "psnr_per_camera_db": [
+   null,
+   null,
+   null
+  ],
+  "max_abs_diff": 0,
+  "note": "identical files; PSNR undefined"
+ },
+ {
+  "ref": "cfgp-off",
+  "other": "cfgp-sea",
+  "same_file": false,
+  "sha": [
+   "028a09997984",
+   "197787e6c875"
+  ],
+  "frames": 603,
+  "psnr_db": 24.85,
+  "psnr_per_camera_db": [
+   25.3,
+   26.37,
+   23.4
+  ],
+  "max_abs_diff": 249
+ },
+ {
+  "ref": "head-off",
+  "other": "uly-off",
+  "same_file": false,
+  "sha": [
+   "028a09997984",
+   "7b8b6a4f670e"
+  ],
+  "frames": 603,
+  "psnr_db": 26.53,
+  "psnr_per_camera_db": [
+   26.98,
+   27.88,
+   25.18
+  ],
+  "max_abs_diff": 252
+ },
+ {
+  "ref": "uly-off",
+  "other": "uly-sea",
+  "same_file": false,
+  "sha": [
+   "7b8b6a4f670e",
+   "cc420a5ca896"
+  ],
+  "frames": 603,
+  "psnr_db": 24.12,
+  "psnr_per_camera_db": [
+   24.34,
+   24.49,
+   23.59
+  ],
+  "max_abs_diff": 255
+ }
+]

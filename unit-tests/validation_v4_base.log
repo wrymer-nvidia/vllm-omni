@@ -1,0 +1,36 @@
+code commit:  5d98274eec3b46f88468e5a7a0fba641966f71dc
+tests commit: 5d98274eec3b46f88468e5a7a0fba641966f71dc
+Python 3.12.3
+pytest 9.1.0
+ruff 0.17.6
+$ pytest -p no:cacheprovider -q -n 8 -rf tests/diffusion/test_result_pump.py tests/diffusion/test_request_chunk_ready.py tests/diffusion/test_multiproc_shutdown_race.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/engine/test_orchestrator_event_driven.py tests/engine/test_orchestrator_error_handling.py tests/engine/test_orchestrator_legacy_dit_load_poll.py tests/entrypoints/test_async_omni_output_fairness.py
+521 passed, 145 warnings in 25.10s
+$ ruff check vllm_omni/diffusion/executor/multiproc_executor.py vllm_omni/diffusion/executor/ray_executor.py vllm_omni/engine/orchestrator.py vllm_omni/entrypoints/async_omni_base.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+All checks passed!
+$ ruff format --check vllm_omni/diffusion/executor/multiproc_executor.py vllm_omni/diffusion/executor/ray_executor.py vllm_omni/engine/orchestrator.py vllm_omni/entrypoints/async_omni_base.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+8 files already formatted
+$ python tools/pre_commit/check_test_marks.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+exit=0
+mypy 1.11.1 (compiled: yes)
+$ python tools/pre_commit/mypy.py 3.10 vllm_omni/diffusion/executor/multiproc_executor.py vllm_omni/diffusion/executor/ray_executor.py vllm_omni/engine/orchestrator.py vllm_omni/entrypoints/async_omni_base.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+vllm_omni/diffusion/executor/multiproc_executor.py:420: error: Incompatible return value type (got "tuple[list[Any | SpawnProcess], list[Any]]", expected "tuple[list[Process], list[Any]]")  [return-value]
+vllm_omni/diffusion/executor/multiproc_executor.py:729: error: Argument 1 to "pop" of "dict" has incompatible type "str | None"; expected "str"  [arg-type]
+vllm_omni/diffusion/executor/multiproc_executor.py:731: error: Invalid index type "str | None" for "dict[str, dict[str, str]]"; expected type "str"  [index]
+vllm_omni/diffusion/executor/multiproc_executor.py:1144: error: Incompatible types in assignment (expression has type "Future[DiffusionOutput]", variable has type "Future[AsyncDiffusionOutput]")  [assignment]
+vllm_omni/entrypoints/async_omni_base.py:442: error: Argument 1 to "resolve" of "AsyncEventResolver" has incompatible type "Any | None"; expected "OmniACK | dict[str, Any]"  [arg-type]
+vllm_omni/entrypoints/async_omni_base.py:451: error: Argument 1 to "resolve" of "AsyncEventResolver" has incompatible type "EngineQueueMessage"; expected "OmniACK | dict[str, Any]"  [arg-type]
+Found 6 errors in 2 files (checked 4 source files)
+tests/diffusion/test_result_pump.py:139: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:210: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:229: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:246: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:413: error: Need type annotation for "rpc_fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:414: error: Need type annotation for "output_fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:483: error: Need type annotation for "healthy_fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:579: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:680: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:942: error: Need type annotation for "fut"  [var-annotated]
+Found 10 errors in 1 file (checked 4 source files)
+$ mypy --python-version 3.10 
+$ mypy --python-version 3.10 --follow-imports skip tests
+exit=1

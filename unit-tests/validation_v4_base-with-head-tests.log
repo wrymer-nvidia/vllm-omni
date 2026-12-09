@@ -1,0 +1,52 @@
+code commit:  5d98274eec3b46f88468e5a7a0fba641966f71dc
+tests commit: b0cf1cc4b341b4d57c58816fd8b3b3aec395dd6f
+Python 3.12.3
+pytest 9.1.0
+ruff 0.17.6
+$ pytest -p no:cacheprovider -q -n 8 -rf tests/diffusion/test_result_pump.py tests/diffusion/test_request_chunk_ready.py tests/diffusion/test_multiproc_shutdown_race.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/engine/test_orchestrator_event_driven.py tests/engine/test_orchestrator_error_handling.py tests/engine/test_orchestrator_legacy_dit_load_poll.py tests/entrypoints/test_async_omni_output_fairness.py
+7 failed, 521 passed, 145 warnings in 28.74s
+E               AssertionError: Timed out waiting for predicate
+E            +  where <test_async_omni_output_fairness._Message object at 0x73f87e601a60> = <weakref at 0x73f87e3f0720; to '_Message' at 0x73f87e601a60>()
+E            +  where tensor([0., 0., 0.]) = <weakref at 0x7a022e942b10; to 'Tensor' at 0x7a022e940190>()
+E            +  where tensor([0., 0.]) = <weakref at 0x794046491120; to 'Tensor' at 0x794046491360>()
+E            +  where tensor([0., 0.]) = <weakref at 0x794046e40b80; to 'Tensor' at 0x794046e43200>()
+E            +  where tensor([0., 0.]) = <weakref at 0x794046e43ec0; to 'Tensor' at 0x794046e418b0>()
+E           AssertionError: assert <test_async_omni_output_fairness._Message object at 0x73f87e601a60> is None
+E           AssertionError: assert tensor([0., 0., 0.]) is None
+E           AssertionError: assert tensor([0., 0.]) is None
+FAILED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+FAILED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+FAILED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+FAILED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+FAILED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+FAILED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+FAILED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+$ ruff check vllm_omni/diffusion/executor/multiproc_executor.py vllm_omni/diffusion/executor/ray_executor.py vllm_omni/engine/orchestrator.py vllm_omni/entrypoints/async_omni_base.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+All checks passed!
+$ ruff format --check vllm_omni/diffusion/executor/multiproc_executor.py vllm_omni/diffusion/executor/ray_executor.py vllm_omni/engine/orchestrator.py vllm_omni/entrypoints/async_omni_base.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+8 files already formatted
+$ python tools/pre_commit/check_test_marks.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+exit=0
+mypy 1.11.1 (compiled: yes)
+$ python tools/pre_commit/mypy.py 3.10 vllm_omni/diffusion/executor/multiproc_executor.py vllm_omni/diffusion/executor/ray_executor.py vllm_omni/engine/orchestrator.py vllm_omni/entrypoints/async_omni_base.py tests/diffusion/test_result_pump.py tests/diffusion/test_ray_executor.py tests/engine/test_orchestrator.py tests/entrypoints/test_async_omni_output_fairness.py
+vllm_omni/diffusion/executor/multiproc_executor.py:420: error: Incompatible return value type (got "tuple[list[Any | SpawnProcess], list[Any]]", expected "tuple[list[Process], list[Any]]")  [return-value]
+vllm_omni/diffusion/executor/multiproc_executor.py:729: error: Argument 1 to "pop" of "dict" has incompatible type "str | None"; expected "str"  [arg-type]
+vllm_omni/diffusion/executor/multiproc_executor.py:731: error: Invalid index type "str | None" for "dict[str, dict[str, str]]"; expected type "str"  [index]
+vllm_omni/diffusion/executor/multiproc_executor.py:1144: error: Incompatible types in assignment (expression has type "Future[DiffusionOutput]", variable has type "Future[AsyncDiffusionOutput]")  [assignment]
+vllm_omni/entrypoints/async_omni_base.py:442: error: Argument 1 to "resolve" of "AsyncEventResolver" has incompatible type "Any | None"; expected "OmniACK | dict[str, Any]"  [arg-type]
+vllm_omni/entrypoints/async_omni_base.py:451: error: Argument 1 to "resolve" of "AsyncEventResolver" has incompatible type "EngineQueueMessage"; expected "OmniACK | dict[str, Any]"  [arg-type]
+Found 6 errors in 2 files (checked 4 source files)
+tests/diffusion/test_result_pump.py:141: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:212: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:231: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:248: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:415: error: Need type annotation for "rpc_fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:416: error: Need type annotation for "output_fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:485: error: Need type annotation for "healthy_fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:581: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:682: error: Need type annotation for "fut"  [var-annotated]
+tests/diffusion/test_result_pump.py:944: error: Need type annotation for "fut"  [var-annotated]
+Found 10 errors in 1 file (checked 4 source files)
+$ mypy --python-version 3.10 
+$ mypy --python-version 3.10 --follow-imports skip tests
+exit=1

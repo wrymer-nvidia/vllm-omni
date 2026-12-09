@@ -1,0 +1,110 @@
+== repeat 1 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.67s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 2 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 20.03s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 3 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.62s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 4 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.87s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 5 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.64s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 6 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.82s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 7 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.54s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 8 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.76s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 9 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 19.73s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+== repeat 10 (head): pytest -n 8 -rA -k while <nine test files>
+8 passed, 145 warnings in 20.18s
+All checks passed!
+PASSED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+PASSED tests/diffusion/test_request_chunk_ready.py::test_chunk_delivered_while_pipeline_forward_is_blocked
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+PASSED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+PASSED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+PASSED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle

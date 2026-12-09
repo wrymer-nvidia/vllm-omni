@@ -1,0 +1,1863 @@
+t 1796748584
+t 1796748585
+47 536788 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748586
+47 717132 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748587
+47 741380 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748588
+47 843552 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748589
+47 940552 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748590
+47 1065360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748591
+47 1200648 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748592
+47 1223484 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748593
+47 1266560 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748594
+47 1294032 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748595
+47 1366496 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748596
+47 1402616 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748597
+47 1441568 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748598
+47 1478332 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748599
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748600
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 559060 /usr/bin/python3 -c from
+t 1796748601
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 700464 /usr/bin/python3 -c from
+t 1796748602
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 737192 /usr/bin/python3 -c from
+t 1796748603
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 794272 /usr/bin/python3 -c from
+t 1796748604
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 903968 /usr/bin/python3 -c from
+t 1796748605
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 1053968 /usr/bin/python3 -c from
+t 1796748606
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 1190620 /usr/bin/python3 -c from
+t 1796748607
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 1252656 /usr/bin/python3 -c from
+t 1796748608
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 1279420 /usr/bin/python3 -c from
+t 1796748609
+47 1516744 /usr/bin/python3 /usr/local/bin/vllm serve
+420 1359876 /usr/bin/python3 -c from
+t 1796748610
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+420 1377816 vLLM-Omni::DiffusionWorker  
+t 1796748611
+420 1751860 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748612
+420 1802880 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748613
+420 1829432 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748614
+420 2109916 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748615
+420 1962584 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748616
+420 2008936 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748617
+420 2072040 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748618
+420 2094824 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748619
+420 2134912 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748620
+420 2136008 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748621
+420 2140140 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748622
+420 2123072 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748623
+420 2144892 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748624
+420 2203252 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748625
+420 2236988 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748626
+420 2260904 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748627
+420 2335172 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748628
+420 2337876 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748629
+420 2352816 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748630
+420 2451416 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748631
+420 2501528 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748632
+420 2954716 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748633
+420 6075164 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748634
+420 7547108 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748635
+420 2705172 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748636
+420 3670548 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748637
+420 2601128 vLLM-Omni::DiffusionWorker  
+47 1516804 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748638
+420 2602932 vLLM-Omni::DiffusionWorker  
+47 1524400 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748639
+420 2603176 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748640
+420 5082924 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748641
+420 7817308 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748642
+420 8036964 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748643
+420 8052932 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748644
+420 8092548 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748645
+420 8095136 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748646
+420 8099440 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748647
+420 8099448 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748648
+420 8099512 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748649
+420 11326460 vLLM-Omni::DiffusionWorker  
+47 1533344 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748650
+420 9364996 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748651
+420 9914856 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748652
+420 12196048 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748653
+420 10984232 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748654
+420 9961332 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748655
+420 13723536 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748656
+420 9941676 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748657
+420 5440548 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748658
+420 5283756 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748659
+420 5462832 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748660
+420 5482472 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748661
+420 5488156 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748662
+420 7587292 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748663
+420 9203204 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748664
+420 13028868 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748665
+420 15975900 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748666
+420 15975900 vLLM-Omni::DiffusionWorker  
+47 1533348 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748667
+420 15990336 vLLM-Omni::DiffusionWorker  
+47 1533352 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748668
+420 16009572 vLLM-Omni::DiffusionWorker  
+47 1533352 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748669
+420 16120652 vLLM-Omni::DiffusionWorker  
+47 1533352 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748670
+420 16151284 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748671
+420 16153668 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748672
+420 16153652 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748673
+420 16156516 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748674
+420 16157968 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748675
+420 16158352 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748676
+420 16158364 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748678
+420 16158364 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748679
+420 16158368 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748680
+420 16158368 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748681
+420 16158372 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748682
+420 16158372 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748683
+420 16158372 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748684
+420 16158372 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748685
+420 16158372 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748686
+420 16158376 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748687
+420 16158376 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748688
+420 16158376 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748689
+420 16158376 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748690
+420 16158376 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748691
+420 16158376 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748692
+420 16158380 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748693
+420 16158380 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748694
+420 16158384 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748695
+420 16158384 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748696
+420 16158384 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748697
+420 16158384 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748698
+420 16158384 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748699
+420 16158388 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748700
+420 16158388 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748701
+420 16158388 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748702
+420 16158388 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748703
+420 16158388 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748704
+420 16158392 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748705
+420 16158392 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748706
+420 16158392 vLLM-Omni::DiffusionWorker  
+47 1533356 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748707
+420 16158392 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748708
+420 16158392 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748709
+420 16158396 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748710
+420 16158396 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748711
+420 16158396 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748712
+420 16158396 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748713
+420 16158400 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748714
+420 16158400 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748715
+420 16158400 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748716
+420 16158400 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748717
+420 16158416 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748718
+420 16188596 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748719
+420 16188604 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748720
+420 16188608 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748721
+420 16188608 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748722
+420 16188608 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748723
+420 16188612 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748724
+420 16188612 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748725
+420 16188612 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748726
+420 16188612 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748727
+420 16188612 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748728
+420 16188612 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748729
+420 16188616 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748730
+420 16188616 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748731
+420 16188616 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748732
+420 16188620 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748733
+420 16188620 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748734
+420 16188620 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748735
+420 16188620 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748736
+420 16188620 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748737
+420 16188624 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748738
+420 16188624 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748739
+420 16188624 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748740
+420 16188624 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748741
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748742
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748743
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748744
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748745
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748746
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748747
+420 16188628 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748748
+420 16188632 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748749
+420 16188632 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748750
+420 16188636 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748751
+420 16188636 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748752
+420 16188636 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748753
+420 16188636 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748754
+420 16188636 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748755
+420 16188640 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748756
+420 16188640 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748757
+420 16188640 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748758
+420 16188640 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748759
+420 16188640 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748760
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748761
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748762
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748763
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748764
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748765
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748766
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748767
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748768
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748769
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748770
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748771
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748772
+420 16189412 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748773
+420 16189416 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748774
+420 16189416 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748775
+420 16189416 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748776
+420 16189416 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748777
+420 16189416 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748778
+420 16189420 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748779
+420 16189420 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748780
+420 16189420 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748782
+420 16189420 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748783
+420 16189420 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748784
+420 16189420 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748785
+420 16189424 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748786
+420 16189424 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748787
+420 16189428 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748788
+420 16189428 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748789
+420 16189428 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748790
+420 16189428 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748791
+420 16189428 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748792
+420 16189432 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748793
+420 16189432 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748794
+420 16189432 vLLM-Omni::DiffusionWorker  
+47 1533360 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748795
+420 16189432 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748796
+420 16189436 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748797
+420 16189436 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748798
+420 16189436 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748799
+420 16189436 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748800
+420 16189436 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748801
+420 16189436 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748802
+420 16189440 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748803
+420 16189440 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748804
+420 16189440 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748805
+420 16189440 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748806
+420 16189444 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748807
+420 16189444 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748808
+420 16189444 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748809
+420 16189444 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748810
+420 16189452 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748811
+420 16189452 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748812
+420 16189452 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748813
+420 16189452 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748814
+420 16189452 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748815
+420 16189456 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748816
+420 16189456 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748817
+420 16189456 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748818
+420 16189456 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748819
+420 16189456 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748820
+420 16189456 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748821
+420 16189460 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748822
+420 16189460 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748823
+420 16189464 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748824
+420 16189464 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748825
+420 16189464 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748826
+420 16189464 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748827
+420 16189464 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748828
+420 16189468 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748829
+420 16189468 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748830
+420 16189468 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748831
+420 16189468 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748832
+420 16189472 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748833
+420 16189472 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748834
+420 16189472 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748835
+420 16189472 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748836
+420 16189472 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748837
+420 16189472 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748838
+420 16189476 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748839
+420 16189476 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748840
+420 16189476 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748841
+420 16189476 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748842
+420 16189480 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748843
+420 16189480 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748844
+420 16189560 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748845
+420 16189796 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748846
+420 16210348 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748847
+420 16212236 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748848
+420 16214948 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748849
+420 16218640 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748850
+420 16218640 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748851
+420 16218640 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748852
+420 16218640 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748853
+420 16512612 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748854
+420 17304048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748855
+420 17304048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748856
+420 17304048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748857
+420 17304048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748858
+420 18099860 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748859
+420 18389448 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748860
+420 18389448 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748861
+420 18389448 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748862
+420 18389448 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748863
+420 19474848 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748864
+420 19474848 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748865
+420 19474848 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748866
+420 19474848 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748867
+420 19474852 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748868
+420 20560248 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748869
+420 20560248 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748870
+420 20560248 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748871
+420 20560248 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748872
+420 20636196 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748873
+420 21645648 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748874
+420 21645648 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748875
+420 21645648 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748876
+420 21645648 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748877
+420 22208528 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748878
+420 22731048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748879
+420 22731048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748880
+420 22731048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748881
+420 22731048 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748882
+420 23771188 vLLM-Omni::DiffusionWorker  
+47 1533364 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748883
+420 25212004 vLLM-Omni::DiffusionWorker  
+47 1533368 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748884
+420 27165116 vLLM-Omni::DiffusionWorker  
+47 1533368 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748885
+420 29098300 vLLM-Omni::DiffusionWorker  
+47 1533368 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748886
+420 31040660 vLLM-Omni::DiffusionWorker  
+47 1533368 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748888
+420 16218664 vLLM-Omni::DiffusionWorker  
+47 4472448 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748889
+420 16218664 vLLM-Omni::DiffusionWorker  
+47 12759424 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748890
+420 16218664 vLLM-Omni::DiffusionWorker  
+47 9131184 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748891
+420 16218664 vLLM-Omni::DiffusionWorker  
+47 11486640 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748892
+420 16218664 vLLM-Omni::DiffusionWorker  
+47 12518872 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748893
+420 16218664 vLLM-Omni::DiffusionWorker  
+47 14290352 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748894
+47 16368440 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748895
+47 17180080 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748896
+47 19651384 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748897
+47 19971504 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748898
+47 20139440 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748899
+47 21115484 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748900
+47 22941104 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748901
+47 24836920 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748902
+47 25726384 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748903
+47 16734656 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748904
+47 16734656 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748905
+47 16974668 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748906
+47 17003912 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748907
+47 17071380 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748908
+47 17139952 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748909
+47 16900592 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16218664 vLLM-Omni::DiffusionWorker  
+t 1796748910
+420 17016052 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748911
+420 19183256 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748912
+420 21088812 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748913
+420 24318396 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748914
+420 22585316 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748915
+420 21784440 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748916
+420 24496208 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748917
+420 22590844 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748918
+420 21769588 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748919
+420 26179384 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748920
+420 21629032 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748921
+420 17213028 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748922
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748923
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748924
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748925
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748926
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748927
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748928
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748929
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748930
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748931
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748932
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748933
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748934
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748935
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748936
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748937
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748938
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748939
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748940
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748941
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748942
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748943
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748944
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748945
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748946
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748947
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748948
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748949
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748950
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748951
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748952
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748953
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748954
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748955
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748956
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748957
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748958
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748959
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748960
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748961
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748962
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748963
+420 16667540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748964
+420 16667616 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748965
+420 16667620 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748966
+420 16667620 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748967
+420 16667620 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748968
+420 16667624 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748969
+420 16667624 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748970
+420 16667628 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748971
+420 16667628 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748972
+420 16667628 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748973
+420 16667628 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748974
+420 16667632 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748975
+420 16667636 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748976
+420 16667636 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748977
+420 16667636 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748978
+420 16667636 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748979
+420 16667640 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748980
+420 16667640 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748981
+420 16667640 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748982
+420 16667644 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748983
+420 16667644 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748984
+420 16667644 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748986
+420 16667644 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748987
+420 16667644 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748988
+420 16667648 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748989
+420 16667648 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748990
+420 16667648 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748991
+420 16667648 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748992
+420 16667648 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748993
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748994
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748995
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748996
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748997
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748998
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796748999
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749000
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749001
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749002
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749003
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749004
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749005
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749006
+420 16667652 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749007
+420 16667656 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749008
+420 16667656 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749009
+420 16667656 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749010
+420 16667660 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749011
+420 16667664 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749012
+420 16667664 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749013
+420 16667664 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749014
+420 16667664 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749015
+420 16667664 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749016
+420 16667668 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749017
+420 16667668 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749018
+420 16667668 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749019
+420 16667668 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749020
+420 16667668 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749021
+420 16667672 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749022
+420 16667672 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749023
+420 16667672 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749024
+420 16667672 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749025
+420 16667680 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749026
+420 16667680 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749027
+420 16667680 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749028
+420 16667680 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749029
+420 16667684 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749030
+420 16667684 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749031
+420 16667684 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749032
+420 16667684 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749033
+420 16667684 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749034
+420 16667688 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749035
+420 16667688 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749036
+420 16667688 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749037
+420 16667688 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749038
+420 16667692 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749039
+420 16667696 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749040
+420 16667696 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749041
+420 16667696 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749042
+420 16667696 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749043
+420 16667700 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749044
+420 16667700 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749045
+420 16667700 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749046
+420 16667700 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749047
+420 16667700 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749048
+420 16667704 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749049
+420 16667704 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749050
+420 16667704 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749051
+420 16667704 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749052
+420 16667708 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749053
+420 16667708 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749054
+420 16667712 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749055
+420 16667712 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749056
+420 16667712 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749057
+420 16667716 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749058
+420 16667716 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749059
+420 16667716 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749060
+420 16667716 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749061
+420 16667720 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749062
+420 16667720 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749063
+420 16667720 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749064
+420 16667720 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749065
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749066
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749067
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749068
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749069
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749070
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749071
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749072
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749073
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749074
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749075
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749076
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749077
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749078
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749079
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749080
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749081
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749082
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749083
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749084
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749085
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749086
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749087
+420 16667724 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749088
+420 16667728 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749089
+420 16667728 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749090
+420 16667728 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749091
+420 16667732 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749092
+420 16667732 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749093
+420 16667732 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749095
+420 16667732 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749096
+420 17753140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749097
+420 17753140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749098
+420 17753140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749099
+420 17753140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749100
+420 17753144 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749101
+420 18838540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749102
+420 18838540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749103
+420 18838540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749104
+420 18838540 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749105
+420 18964788 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749106
+420 19923940 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749107
+420 19923940 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749108
+420 19923940 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749109
+420 19923940 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749110
+420 20512240 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749111
+420 21009340 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749112
+420 21009340 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749113
+420 21009340 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749114
+420 21009340 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749115
+420 22035200 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749116
+420 22094740 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749117
+420 22094740 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749118
+420 22094740 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749119
+420 22094740 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749120
+420 23180140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749121
+420 23180140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749122
+420 23180140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749123
+420 23180140 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749124
+420 23180144 vLLM-Omni::DiffusionWorker  
+47 1708680 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749125
+420 24630408 vLLM-Omni::DiffusionWorker  
+47 1708684 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749126
+420 26559340 vLLM-Omni::DiffusionWorker  
+47 1708684 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749127
+420 28493520 vLLM-Omni::DiffusionWorker  
+47 1708684 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749128
+420 30281748 vLLM-Omni::DiffusionWorker  
+47 1708684 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749129
+420 31859632 vLLM-Omni::DiffusionWorker  
+47 1708684 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749130
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 5719692 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749131
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 13717068 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749132
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 9474140 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749133
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 11695320 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749134
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 14363308 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749135
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 14628056 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749136
+47 16675868 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749137
+47 17444056 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749138
+47 20136988 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749139
+47 20155928 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749140
+47 20573400 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749141
+47 22564612 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749142
+47 23434456 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749143
+47 25703452 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749144
+47 26311896 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749145
+47 16904292 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749146
+47 16923036 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749147
+47 16981680 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749148
+47 17025636 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749149
+47 17079376 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749150
+47 17149036 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749151
+47 16874384 /usr/bin/python3 /usr/local/bin/vllm serve
+420 16667736 vLLM-Omni::DiffusionWorker  
+t 1796749152
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749153
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749154
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749155
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749156
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749157
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749158
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749159
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749160
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749161
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749162
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749163
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749164
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749165
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749166
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749167
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749168
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749169
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749170
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749171
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749172
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749173
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749174
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749175
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749176
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749177
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749178
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749179
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749180
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749181
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749182
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749183
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749184
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749185
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749186
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749187
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749188
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749189
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749190
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749191
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749192
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749193
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749194
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749195
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749196
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749197
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749199
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749200
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749201
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749202
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749203
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749204
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749205
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749206
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749207
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749208
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749209
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749210
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749211
+420 16667736 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749212
+420 16667280 vLLM-Omni::DiffusionWorker  
+47 1678780 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749213
+420 16647248 vLLM-Omni::DiffusionWorker  
+47 1678768 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749214
+420 16646936 vLLM-Omni::DiffusionWorker  
+47 1678768 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749215
+47 1678752 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749216
+47 1678752 /usr/bin/python3 /usr/local/bin/vllm serve
+t 1796749217

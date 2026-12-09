@@ -1,0 +1,18 @@
+eager-base done
+  ready, before the first request 1.53 | after each request +30s [24.5, 24.47] | idle end-3 24.47 | peak 41.76
+  sha ['88a73a165dd4', '88a73a165dd4']
+eager-head done
+  ready, before the first request 1.53 | after each request +30s [1.67, 1.72] | idle end-3 1.72 | peak 24.69
+  sha ['88a73a165dd4', '88a73a165dd4']
+compile-base done
+  ready, before the first request 1.52 | after each request +30s [24.46, 24.5] | idle end-3 24.5 | peak 40.66
+  sha ['b1c9ffdaf059', 'b1c9ffdaf059']
+compile-head done
+  ready, before the first request 1.53 | after each request +30s [1.71, 1.68] | idle end-3 1.68 | peak 26.31
+  sha ['b1c9ffdaf059', 'b1c9ffdaf059']
+inprocess-base done
+  ready, before the first request 2.66 | after each request +30s [30.37, 30.38] | idle end-3 30.38 | peak 53.38
+  sha ['b1c9ffdaf059', 'b1c9ffdaf059']
+inprocess-head done
+  ready, before the first request 2.67 | after each request +30s [15.24, 15.17] | idle end-3 15.17 | peak 39.67
+  sha ['ab061235f28b', 'ab061235f28b']

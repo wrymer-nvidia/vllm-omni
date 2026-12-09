@@ -42,7 +42,7 @@ Each of `eager/`, `compile/`, `inprocess/` has `base/` and `head/` with one run:
 | File | Content |
 |---|---|
 | `measured_0.preview.mp4` | Playable preview of the measured output, re-encoded to fit the repository file limit: `ffmpeg -i measured_0.mp4 -c:v libx264 -preset medium -b:v 12M -maxrate 14M -bufsize 28M -pix_fmt yuv420p -movflags +faststart`. Encoded once per distinct original, so runs with the same output hash carry the same preview file. |
-| `measured_0.mp4.part-*` (`eager/` only) | The original measured output, split; `cat measured_0.mp4.part-* > measured_0.mp4` restores it |
+| `measured_0.mp4.part-*` | The original measured output, split into parts under 100 MB; `cat measured_0.mp4.part-* > measured_0.mp4` restores it |
 | `sha256.txt` | sha256 of the original warm-up and measured outputs |
 | `ffprobe.txt` | Codec, size, frame rate, duration and frame count of the originals |
 | `proc_rss_1s.txt` | RSS of every process above 500 MB, once a second (`t <unix>` then `pid rss_kb cmd`) |
@@ -56,7 +56,7 @@ Each of `eager/`, `compile/`, `inprocess/` has `base/` and `head/` with one run:
 `rss_summary.txt` is the output of `scripts/rss_timeline.py` on the six runs.
 
 `unit-tests/` holds commit-stamped logs of the unit tests, ruff, the test-mark check and mypy for the head, the
-base, and the base code with the head's tests (the seven new cases fail there), plus ten repeats of the new cases.
+base, and the base code with the head's tests (the seven new cases fail there), plus ten repeats of the new cases (taken on the working tree just before the commit; that one log is not commit-stamped).
 
 ## Reproduce
 

@@ -12,6 +12,8 @@ import torch
 from torch import nn
 from vllm.distributed import tensor_model_parallel_all_reduce
 
+from vllm_omni.diffusion.data import AttentionSpec
+
 from .multiview_attention import multiview_attention
 from .multiview_flex_attention import (
     MaskItem,
@@ -174,6 +176,9 @@ class Cosmos3MultiviewVFMTransformer(Cosmos3VFMTransformer):
             )
         deployment = _tf_config_get(od_config.tf_model_config, "multiview", {})
         super().__init__(*args, **kwargs)
+        gen_spec = attention_config.resolve_with_source("cosmos3.gen", "self")[0] if attention_config else None
+        sage_selected = isinstance(gen_spec, AttentionSpec) and gen_spec.backend.upper() == "SAGE_ATTN"
+        self._maskless_kernel = "sage" if sage_selected else None
         self.lidar_config = _tf_config_get(deployment, "lidar", None)
         self.lidar_patch_hw: tuple[int, int]
         if self.lidar_config is not None:
@@ -333,7 +338,9 @@ class Cosmos3MultiviewVFMTransformer(Cosmos3VFMTransformer):
                 prepare_maskless_context,
             )
 
-            context = prepare_maskless_context(context, num_und_tokens=int(text_ids.shape[1]), device=camera.device)
+            context = prepare_maskless_context(
+                context, num_und_tokens=int(text_ids.shape[1]), device=camera.device, kernel=self._maskless_kernel
+            )
             context = prepare_long_first_same_view_context(context, head_dim=self.head_dim, dtype=camera.dtype)
             final_context = prepare_last_layer_same_view_context(context, head_dim=self.head_dim, dtype=camera.dtype)
         # Compact prompt-dependent dimensions cross the compiled GEN boundary

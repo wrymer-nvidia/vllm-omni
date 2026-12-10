@@ -21,7 +21,7 @@ from diffusers.utils.torch_utils import randn_tensor
 from diffusers.video_processor import VideoProcessor
 from vllm.logger import init_logger
 
-from vllm_omni.diffusion.data import DiffusionOutput, OmniDiffusionConfig
+from vllm_omni.diffusion.data import AttentionSpec, DiffusionOutput, OmniDiffusionConfig
 from vllm_omni.diffusion.worker.request_batch import DiffusionRequestBatch
 from vllm_omni.model_extras.cosmos3 import (
     COSMOS3_MULTIVIEW_FRAME_RATE_FIELDS,
@@ -414,6 +414,31 @@ def _validate_multiview_cache_backend(od_config: OmniDiffusionConfig) -> None:
         )
 
 
+def _warn_ignored_generation_attention(od_config: OmniDiffusionConfig, multiview_backend: str) -> None:
+    """Warn when the ``cosmos3.gen`` attention spec selects something the multiview generation attention ignores."""
+    attention_config = od_config.diffusion_attention_config
+    if attention_config.strategy is not None:
+        return
+    spec, source = attention_config.resolve_with_source("cosmos3.gen", "self")
+    if spec is None:
+        return
+    selected = spec.backend.upper() if isinstance(spec, AttentionSpec) else spec.name
+    if selected == "FLASH_ATTN" or (selected == "SAGE_ATTN" and multiview_backend == "maskless"):
+        return
+    if selected == "SAGE_ATTN":
+        logger.warning(
+            "Cosmos3 multiview applies SAGE_ATTN (%s) only with the maskless backend; the %s backend ignores it.",
+            source,
+            multiview_backend,
+        )
+        return
+    logger.warning(
+        "Cosmos3 multiview generation attention ignores %s (%s); only SAGE_ATTN with the maskless backend changes it.",
+        selected,
+        source,
+    )
+
+
 class Cosmos3MultiviewPipeline(MultiviewVaeMixin, Cosmos3OmniDiffusersPipeline):
     """Joint camera/LiDAR and camera-only generation with checkpoint-owned view layouts."""
 
@@ -461,6 +486,7 @@ class Cosmos3MultiviewPipeline(MultiviewVaeMixin, Cosmos3OmniDiffusersPipeline):
         if od_config.enable_session_state_manager:
             raise ValueError("Cosmos3-Nano-Transfer-Auto does not support enable_session_state_manager.")
         _validate_multiview_cache_backend(od_config)
+        _warn_ignored_generation_attention(od_config, resolved_backend)
         super().__init__(od_config=od_config, prefix=prefix)
         if self.device.type != "cuda":
             raise ValueError("Cosmos3-Nano-Transfer-Auto requires CUDA for multiview attention.")

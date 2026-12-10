@@ -1,0 +1,2 @@
+pr4f-instr-full-card-s2 requests=4 measured=3 vision_frames=[201] {'vision_run': 1988, 'vision_prepare': 3317, 'control_run': 1978, 'control_prepare': 3115, 'total': 7121}
+pr4f-instr-head-card-s2 requests=4 measured=3 vision_frames=[5] {'vision_run': 60, 'vision_prepare': 339, 'control_run': 2014, 'control_prepare': 2999, 'total': 4048}

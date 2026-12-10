@@ -1,0 +1,23 @@
+commit: 466ec012e5b037dfd2334592a194f774f74da7a3  uncommitted files: 0
+cuda available: False
+$ pytest -n 0 tests/diffusion/distributed/test_wan_vae_encoder_fastpath.py tests/diffusion/models/cosmos3/test_multiview_vae.py tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+481 passed, 19 warnings in 18.03s
+--- ruff
+ruff 0.14.10
+All checks passed!
+ruff-check-exit=0
+5 files already formatted
+ruff-format-exit=0
+check_test_marks exit=0
+check_spdx_header exit=0
+check_forbidden_imports exit=0
+check_torch_cuda exit=0
+--- mypy 1.11.1 via tools/pre_commit/mypy.py
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py:804: error: Need type annotation for "initialized" (hint: "initialized: list[<type>] = ...")  [var-annotated]
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py:805: error: Need type annotation for "checked" (hint: "checked: list[<type>] = ...")  [var-annotated]
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py:914: error: Need type annotation for "converted_views" (hint: "converted_views: list[<type>] = ...")  [var-annotated]
+Found 3 errors in 1 file (checked 3 source files)
+$ mypy --python-version 3.12 --follow-imports skip tests
+mypy-exit=1

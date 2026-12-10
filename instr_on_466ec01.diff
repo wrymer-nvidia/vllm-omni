@@ -1,0 +1,71 @@
+diff --git a/vllm_omni/diffusion/models/cosmos3/multiview_vae.py b/vllm_omni/diffusion/models/cosmos3/multiview_vae.py
+index 0b4b41b..01ee6e8 100644
+--- a/vllm_omni/diffusion/models/cosmos3/multiview_vae.py
++++ b/vllm_omni/diffusion/models/cosmos3/multiview_vae.py
+@@ -65,6 +65,8 @@ class MultiviewVaeMixin:
+         ``vision_views``; its other latent frames and views are zero. The VAE is
+         causal in time, so the encoded latent frames equal those of the full clip.
+         """
++        if os.environ.get("VLLM_OMNI_PR4_FULL") == "1":
++            vision_frames = num_frames
+         latent_shape = (
+             1,
+             self.transformer.latent_channel_size,
+@@ -135,7 +137,56 @@ class MultiviewVaeMixin:
+                 )
+ 
+         os.environ.setdefault("IMAGEIO_FFMPEG_NO_PREVENT_SIGINT", "1")
+-        results = self._vae_scheduler.run_on_all(tasks)
++        import dataclasses
++        import hashlib
++        import time
++
++        from vllm.logger import init_logger
++
++        pr4_log = init_logger(__name__)
++
++        def _timed(task: VaeTask) -> VaeTask:
++            def run(prepared: Any) -> torch.Tensor:
++                torch.accelerator.synchronize()
++                start = time.perf_counter()
++                value = task.run(prepared)
++                torch.accelerator.synchronize()
++                pr4_log.info("PR4 task=%s run_ms=%.2f shape=%s", task.key, 1e3 * (time.perf_counter() - start), tuple(value.shape))
++                return value
++
++            def prepare() -> Any:
++                start = time.perf_counter()
++                value = task.prepare()
++                pr4_log.info("PR4 task=%s prepare_ms=%.2f", task.key, 1e3 * (time.perf_counter() - start))
++                return value
++
++            return dataclasses.replace(task, run=run, prepare=prepare if task.prepare is not None else None)
++
++        torch.accelerator.synchronize()
++        pr4_start = time.perf_counter()
++        results = self._vae_scheduler.run_on_all([_timed(task) for task in tasks])
++        torch.accelerator.synchronize()
++        pr4_log.info(
++            "PR4 encode_inputs_ms=%.2f vision_frames=%d num_frames=%d vision_views=%s tasks=%d",
++            1e3 * (time.perf_counter() - pr4_start), vision_frames, num_frames, list(vision_views), len(tasks),
++        )
++        if os.environ.get("VLLM_OMNI_PR4_COMPARE") == "1":
++            for index in vision_views:
++                full_pixels = self._prepare_camera_major_pixels(
++                    [views[index]], field="vision", height=height, width=width, num_frames=num_frames,
++                    keep_first=keep_first, require_complete=require_complete, load_frames=stream_media_to_uint8_cthw,
++                )
++                full = self._encode_video_tensor(full_pixels)
++                got = results[f"vision/{index}"]
++                kept = got.shape[2]
++                diff = (full[:, :, :kept].float() - got.float()).abs().max().item()
++                pr4_log.info(
++                    "PR4 compare view=%d kept_latent_frames=%d full_latent_frames=%d bit_identical=%s max_abs_diff=%.9g "
++                    "kept_abs_max=%.6g sha_trunc=%s sha_full_prefix=%s dtype=%s",
++                    index, kept, full.shape[2], torch.equal(full[:, :, :kept], got), diff, got.float().abs().max().item(),
++                    hashlib.sha256(got.float().cpu().numpy().tobytes()).hexdigest()[:16],
++                    hashlib.sha256(full[:, :, :kept].float().cpu().numpy().tobytes()).hexdigest()[:16], got.dtype,
++                )
+         vision = control = lidar_control = None
+         if vision_views:
+             vision = torch.zeros(

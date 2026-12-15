@@ -1,0 +1,16 @@
+# vllm-omni commit: e6e81d9f822919578566bd5e5dbf71ad8fe418aa; files changed against 6435c04434bc: docs/user_guide/diffusion/attention_backends/sage.md tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py tests/diffusion/models/cosmos3/test_multiview_attention.py tests/diffusion/models/cosmos3/test_multiview_maskless_attention.py vllm_omni/diffusion/models/cosmos3/multiview_flex_attention.py vllm_omni/diffusion/models/cosmos3/multiview_maskless_attention.py vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_multiview.py 
+tools/pre_commit/check_torch_cuda.py rc=0
+tools/pre_commit/check_forbidden_imports.py rc=0
+tools/pre_commit/check_spdx_header.py rc=0
+tools/pre_commit/check_test_marks.py rc=0
+ruff 0.17.7
+All checks passed!
+ruff check rc=0
+7 files already formatted
+ruff format --check rc=0
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py:805: error: Need type annotation for "initialized" (hint: "initialized: list[<type>] = ...")  [var-annotated]
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py:806: error: Need type annotation for "checked" (hint: "checked: list[<type>] = ...")  [var-annotated]
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py:915: error: Need type annotation for "converted_views" (hint: "converted_views: list[<type>] = ...")  [var-annotated]
+Found 3 errors in 1 file (checked 3 source files)
+$ mypy --python-version 3.12 --follow-imports skip tests
+mypy rc=1

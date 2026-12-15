@@ -1,0 +1,491 @@
+# vllm-omni commit: 6435c04434bc572723ea336556a4293ad2d63bec (tracked files modified: 0)
+# device: cpu; image: vllm-omni base image + SageAttention 2.2, tree's vllm_omni/ and tests/ mounted
+# command: python3 -m pytest tests/diffusion/models/cosmos3/test_multiview_maskless_attention.py tests/diffusion/models/cosmos3/test_multiview_attention.py tests/diffusion/models/cosmos3/test_cosmos3_transformer.py tests/diffusion/attention/test_sage_attn.py -q -rs -p no:cacheprovider -o addopts=
+# cuda available: False 
+................................................................ssssss.. [ 23%]
+.....................s..........................................FFF..... [ 46%]
+......................................................FFFFFFFFFFF.s..... [ 69%]
+............FFFFF....................................................... [ 92%]
+......................                                                   [100%]
+=================================== FAILURES ===================================
+______________ test_edge_und_and_gen_use_relu2_and_no_und_qk_norm ______________
+>       model = Cosmos3EdgeVFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:951: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_edge_und_and_gen_use_relu2_and_no_und_qk_norm
+__________________ test_edge_creates_gen_k_norm_when_enabled ___________________
+>       model = Cosmos3EdgeVFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:978: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_edge_creates_gen_k_norm_when_enabled
+__________________ test_edge_supports_no_gen_qk_norm_variant ___________________
+>       model = Cosmos3EdgeVFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1001: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_edge_supports_no_gen_qk_norm_variant
+_______________________ test_qwen_gen_mlp_remains_gated ________________________
+>       model = Cosmos3VFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1566: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_qwen_gen_mlp_remains_gated
+___ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-full-False] ___
+edge = False, use_hsdp = False, strategy = 'full'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da382bd760>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-full-False]
+___ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-full-True] ____
+edge = True, use_hsdp = False, strategy = 'full'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3aca7a10>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-full-True]
+_ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-pre_sharded-False] _
+edge = False, use_hsdp = False, strategy = 'pre_sharded'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3b061940>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-pre_sharded-False]
+_ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-pre_sharded-True] _
+edge = True, use_hsdp = False, strategy = 'pre_sharded'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da382bc3b0>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-pre_sharded-True]
+___ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-full-False] ____
+edge = False, use_hsdp = True, strategy = 'full'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da382bcb00>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-full-False]
+____ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-full-True] ____
+edge = True, use_hsdp = True, strategy = 'full'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3b05aed0>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-full-True]
+_ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-pre_sharded-False] _
+edge = False, use_hsdp = True, strategy = 'pre_sharded'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3b06ab70>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-pre_sharded-False]
+_ test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-pre_sharded-True] _
+edge = True, use_hsdp = True, strategy = 'pre_sharded'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3ae81be0>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1600: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-pre_sharded-True]
+_ test_cosmos3_pre_sharded_meta_processing_accepts_real_unquantized_blocks[False] _
+edge = False
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3ae85cd0>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1625: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_pre_sharded_meta_processing_accepts_real_unquantized_blocks[False]
+_ test_cosmos3_pre_sharded_meta_processing_accepts_real_unquantized_blocks[True] _
+edge = True
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3b0f7800>
+>       model = model_cls(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1625: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:271: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:204: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py:152: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_cosmos3_pre_sharded_meta_processing_accepts_real_unquantized_blocks[True]
+__________ test_transformer_builds_full_layer_replica_without_pp_init __________
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3b0617f0>
+>       model = transformer_cosmos3.Cosmos3VFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:2190: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_transformer_builds_full_layer_replica_without_pp_init
+_______________ test_model_cpu_offload_rejects_pipeline_parallel _______________
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da3b062900>
+>       model = transformer_cosmos3.Cosmos3VFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:2206: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_model_cpu_offload_rejects_pipeline_parallel
+____ test_build_pp_intermediate_tensors_sends_und_cache_on_first_step_only _____
+>       model = transformer_cosmos3.Cosmos3VFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:2218: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_build_pp_intermediate_tensors_sends_und_cache_on_first_step_only
+____ test_maybe_load_und_cache_and_prep_sizes_from_pp_intermediate_tensors _____
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da382bc470>
+>       model = transformer_cosmos3.Cosmos3VFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:2244: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_maybe_load_und_cache_and_prep_sizes_from_pp_intermediate_tensors
+____________ test_run_gen_layers_rejects_cache_dit_wrapper_under_pp ____________
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x73da382bef00>
+>       model = transformer_cosmos3.Cosmos3VFMTransformer(
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:2283: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1612: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1310: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:1114: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py:720: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:2277: in build_attention
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/layer.py:628: in __init__
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:220: in get_attn_backend_for_role
+/usr/local/lib/python3.12/dist-packages/vllm_omni/diffusion/attention/selector.py:68: in _cached_get_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/interface.py:189: in resolve_diffusion_attn_backend
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:89: in get_diffusion_attn_backend_cls
+/usr/local/lib/python3.12/dist-packages/vllm_omni/platforms/cuda/platform.py:388: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:782: in get_device_capability
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:799: in get_device_properties
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+>           torch._C._cuda_init()
+E           RuntimeError: No CUDA GPUs are available
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:591: RuntimeError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_run_gen_layers_rejects_cache_dit_wrapper_under_pp
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/dist-packages/vllm_omni/__init__.py:22
+../usr/local/lib/python3.12/dist-packages/_pytest/config/__init__.py:1636
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/blockscaled_contiguous_gather_grouped_gemm_act_fusion.py:3641
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/blackwell/moe_w4a16_kernel.py:2893
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:29
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:31
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/utils.py:34
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:968
+../usr/local/lib/python3.12/dist-packages/flashinfer/fused_moe/cute_dsl/hopper/contiguous_grouped_gemm_finalize_fusion.py:970
+../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:447
+../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_blackwell.py:2690
+../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+../usr/local/lib/python3.12/dist-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../usr/local/lib/python3.12/dist-packages/vllm_omni/protocol/realtime/audio.py:17
+tests/diffusion/models/cosmos3/test_multiview_maskless_attention.py::test_maskless_matches_triton_flex_on_cpu
+--- Running Summary
+=========================== short test summary info ============================
+SKIPPED [6] tests/diffusion/models/cosmos3/test_multiview_maskless_attention.py:468: requires CUDA and vLLM's bundled FlashAttention
+SKIPPED [1] tests/diffusion/models/cosmos3/test_multiview_attention.py:194: CUDA numerical comparison
+SKIPPED [1] tests/diffusion/models/cosmos3/test_cosmos3_transformer.py:1713: Accelerator required for this test
+19 failed, 283 passed, 8 skipped, 21 warnings in 54.39s

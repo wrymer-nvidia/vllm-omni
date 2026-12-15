@@ -1,34 +1,138 @@
-{
- "reference": "gpu0-base",
- "other": "gpu0-head-sage",
- "frames_total": 603,
- "frames_per_camera": 201,
- "height": 480,
- "width": 832,
- "identical_frames": 0,
- "cameras": [
-  {
-   "camera": 0,
-   "psnr_mean_db": 22.50571990557528,
-   "psnr_min_db": 19.98966988899157,
-   "psnr_min_frame": 98,
-   "psnr_pooled_db": 22.322700562815733
-  },
-  {
-   "camera": 1,
-   "psnr_mean_db": 22.2933790987721,
-   "psnr_min_db": 16.995134520103367,
-   "psnr_min_frame": 38,
-   "psnr_pooled_db": 21.155353614617354
-  },
-  {
-   "camera": 2,
-   "psnr_mean_db": 23.145702179018656,
-   "psnr_min_db": 20.51524011828652,
-   "psnr_min_frame": 54,
-   "psnr_pooled_db": 22.899019884493907
-  }
- ],
- "all_cameras_psnr_mean_db": 22.648267061122013,
- "all_cameras_psnr_min_db": 16.995134520103367
-}
+[
+ {
+  "reference": "gpu0-base",
+  "other": "gpu0-head-sage-gen",
+  "frames_total": 603,
+  "frames_per_camera": 201,
+  "height": 480,
+  "width": 832,
+  "identical_frames": 0,
+  "cameras": [
+   {
+    "camera": 0,
+    "psnr_mean_db": 23.764978262163844,
+    "psnr_min_db": 20.600145710413624,
+    "psnr_min_frame": 64,
+    "psnr_pooled_db": 23.468829041689748
+   },
+   {
+    "camera": 1,
+    "psnr_mean_db": 25.21565290643769,
+    "psnr_min_db": 18.524649354260365,
+    "psnr_min_frame": 82,
+    "psnr_pooled_db": 23.805574228420205
+   },
+   {
+    "camera": 2,
+    "psnr_mean_db": 25.411747664210203,
+    "psnr_min_db": 23.047745932684837,
+    "psnr_min_frame": 102,
+    "psnr_pooled_db": 25.3026129290293
+   }
+  ],
+  "all_cameras_psnr_mean_db": 24.797459610937246,
+  "all_cameras_psnr_min_db": 18.524649354260365
+ },
+ {
+  "reference": "gpu0-base",
+  "other": "gpu0-base-sage-global",
+  "frames_total": 603,
+  "frames_per_camera": 201,
+  "height": 480,
+  "width": 832,
+  "identical_frames": 0,
+  "cameras": [
+   {
+    "camera": 0,
+    "psnr_mean_db": 25.464884443822864,
+    "psnr_min_db": 21.383280086729695,
+    "psnr_min_frame": 65,
+    "psnr_pooled_db": 24.860846338347375
+   },
+   {
+    "camera": 1,
+    "psnr_mean_db": 23.64340219873756,
+    "psnr_min_db": 17.283080391244656,
+    "psnr_min_frame": 38,
+    "psnr_pooled_db": 21.91666530203946
+   },
+   {
+    "camera": 2,
+    "psnr_mean_db": 25.865662311918257,
+    "psnr_min_db": 22.592509443362584,
+    "psnr_min_frame": 141,
+    "psnr_pooled_db": 25.706858162638113
+   }
+  ],
+  "all_cameras_psnr_mean_db": 24.99131631815956,
+  "all_cameras_psnr_min_db": 17.283080391244656
+ },
+ {
+  "reference": "gpu0-base",
+  "other": "gpu0-head-sage",
+  "frames_total": 603,
+  "frames_per_camera": 201,
+  "height": 480,
+  "width": 832,
+  "identical_frames": 0,
+  "cameras": [
+   {
+    "camera": 0,
+    "psnr_mean_db": 22.50571990557528,
+    "psnr_min_db": 19.98966988899157,
+    "psnr_min_frame": 98,
+    "psnr_pooled_db": 22.322700562815733
+   },
+   {
+    "camera": 1,
+    "psnr_mean_db": 22.2933790987721,
+    "psnr_min_db": 16.995134520103367,
+    "psnr_min_frame": 38,
+    "psnr_pooled_db": 21.155353614617354
+   },
+   {
+    "camera": 2,
+    "psnr_mean_db": 23.145702179018656,
+    "psnr_min_db": 20.51524011828652,
+    "psnr_min_frame": 54,
+    "psnr_pooled_db": 22.899019884493907
+   }
+  ],
+  "all_cameras_psnr_mean_db": 22.648267061122013,
+  "all_cameras_psnr_min_db": 16.995134520103367
+ },
+ {
+  "reference": "gpu0-head-sage-gen",
+  "other": "gpu0-head-sage",
+  "frames_total": 603,
+  "frames_per_camera": 201,
+  "height": 480,
+  "width": 832,
+  "identical_frames": 0,
+  "cameras": [
+   {
+    "camera": 0,
+    "psnr_mean_db": 24.88406909586229,
+    "psnr_min_db": 21.073624889319433,
+    "psnr_min_frame": 31,
+    "psnr_pooled_db": 24.250093497407768
+   },
+   {
+    "camera": 1,
+    "psnr_mean_db": 24.040455989525892,
+    "psnr_min_db": 16.967699725322532,
+    "psnr_min_frame": 38,
+    "psnr_pooled_db": 22.540469785696658
+   },
+   {
+    "camera": 2,
+    "psnr_mean_db": 22.15448256737219,
+    "psnr_min_db": 19.828214937272584,
+    "psnr_min_frame": 55,
+    "psnr_pooled_db": 21.938483036100376
+   }
+  ],
+  "all_cameras_psnr_mean_db": 23.693002550920124,
+  "all_cameras_psnr_min_db": 16.967699725322532
+ }
+]

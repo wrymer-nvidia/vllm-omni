@@ -9,11 +9,11 @@ Opt-in SageAttention 2.2 kernel for the same-view pass of `Cosmos3MultiviewPipel
 | --- | --- |
 | Base | `6435c04434bc572723ea336556a4293ad2d63bec` (`main`) |
 | Measured commit | `082e1312f4bb153b85fc3a3c890ee782f894adef` |
-| PR head | `e6e81d9f822919578566bd5e5dbf71ad8fe418aa` |
+| PR head | `0211ffad5089c6e8a65a9095ad4c251108152f6e` |
 
-The two commits after the measured commit share the `cosmos3.gen` backend lookup between the kernel
-selection and the load-time warning, reject the `sage` kernel outside the multiview op, add tests and
-reword the docs. They do not change the attention computation.
+The three commits after the measured commit share the `cosmos3.gen` backend lookup between the kernel
+selection and the load-time warning, reject the `sage` kernel outside the multiview op, add tests, reword
+the docs and add a note to the recipe. They do not change the attention computation.
 
 ## What each artifact was produced on
 
@@ -21,7 +21,7 @@ reword the docs. They do not change the attention computation.
 | --- | --- | --- |
 | `runs/gpu*-base`, `runs/gpu*-base-sage-global`, `runs/eager-base`, `clips/base.mp4`, `clips/base_with_sage_attn_flag.mp4` | base `6435c0443` | built from the base commit, id `36c09afbbd6f…` |
 | `runs/gpu*-head-off`, `runs/gpu*-head-sage-gen`, `runs/gpu*-head-sage`, `runs/eager-head-off`, `clips/sage_attn_generation_only.mp4`, `clips/sage_attn.mp4`, `pair_videos/` | measured commit `082e1312f` | built from that commit, id `5ee06a664c30…` |
-| `test_logs/` | PR head `e6e81d9f8` and base `6435c0443`, checkout mounted over the `5ee06a664c30…` image | |
+| `test_logs/` | `e6e81d9f8` (the PR head without its last, recipe-only commit) and base `6435c0443`, checkout mounted over the `5ee06a664c30…` image | |
 | `runs/func-sp2-sage`, `runs/func-cfg2-sage` | `vllm_omni/` identical to the measured commit, mounted over an image built from `060840446` | id `85396f92db0f…` |
 | `runs/func-lidar-sage`, `runs/func-7cam720p-s6-sage` | `060840446` plus the load-time warning (`code.diff` in each run), mounted over the same image | id `85396f92db0f…` |
 | `runs/func-*-base` | base `6435c0443` | built from the base commit on the second node, id `3483e6008c66…` |
@@ -50,7 +50,7 @@ Every image has SageAttention 2.2 (`eed55afe`) installed on top with `harness/in
 | --- | --- |
 | `clips/` | Unmodified server outputs, first measured request on GPU 0 of the four arms named in the table above. 832x480, 30 fps, 603 frames (3 cameras x 201, camera-major), 20.1 s. |
 | `pair_videos/` | Per-camera side-by-side clips, `clips/base.mp4` on the left and `clips/sage_attn.mp4` on the right, re-encoded (`harness/pair_videos.sh`). |
-| `runs/<run>/` | `requests.jsonl` (wall time, `X-Inference-Time-S`, `X-Peak-Memory-MB`, `X-Stage-Durations`, output SHA-256 per request), `server.log`, `env.txt`, `request.json`, `ffprobe.txt`, `gpu_memory_1s.csv`, `sha256.txt`. |
+| `runs/<run>/` | `requests.jsonl` (wall time, `X-Inference-Time-S`, `X-Peak-Memory-MB`, `X-Stage-Durations`, output SHA-256 per request), `server.log`, `env.txt`, `request.json`, `ffprobe.txt`, `gpu_memory_1s.csv`, `sha256.txt`. The LiDAR, Ulysses and CFG-parallel `func-*` runs also hold their output `measured_0.mp4`. |
 | `runs/psnr.json` | Per-camera PSNR on decoded frames for the pairs quoted below. |
 | `test_logs/` | Unit-test and pre-commit output; each log starts with the commit and the command. |
 | `harness/` | Client, server wrapper, launcher, queue scripts, PSNR script, SageAttention install, pair-video recipe. |
@@ -126,7 +126,7 @@ One request each after a warm-up, on a second H200 node, on the code listed in t
 | 2 GPUs, CFG parallel 2 (`func-cfg2-sage`) | 29 frames, 4 steps | not run | 4.3 s, 36,426 MB per GPU |
 | 7 cameras, 1280x720 (`func-7cam720p-s6-*`) | 201 frames, 6 steps | 1024.0 s, 77,414 MB | 901.5 s, 78,148 MB |
 
-The Ulysses and CFG-parallel `SAGE_ATTN` runs produced the same file. The seven-camera base and `SAGE_ATTN`
-runs used different GPUs. The outputs of the functional checks are not included; the two seven-camera
-outputs are 232.4 MB and 231.5 MB (1407 frames at 1280x720), above the 100 MB file limit, and their SHA-256
-are in `runs/func-7cam720p-s6-*/sha256.txt`.
+The Ulysses and CFG-parallel `SAGE_ATTN` runs produced the same file. The LiDAR and seven-camera base and
+`SAGE_ATTN` runs used different GPUs. The two seven-camera outputs are not included: they are 232.4 MB and
+231.5 MB (1407 frames at 1280x720), above the 100 MB file limit; their SHA-256 are in
+`runs/func-7cam720p-s6-*/sha256.txt`.

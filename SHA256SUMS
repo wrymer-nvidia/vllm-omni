@@ -1,4 +1,4 @@
-5a188473bc55a18b11463a620f7730d2b588a62cf229bbe408b76a1ea9695b1a  ./README.md
+8fe4dac108f1171e1a8dc83962c29bf7d5500193fcc120d3a3c8cba7287cc3e0  ./README.md
 f44b7ae7606f64daf60992c342ac62667ead45f380b115ceeca2746d017761ce  ./clips/base.mp4
 deca4add4a3a44175a8e94bd2fb0a5a55837c272a8eac441e56d1553208c0a99  ./clips/base_with_sage_attn_flag.mp4
 ce05e4d79fd6997ad1329ca1bfbbf901ba9ccad9fef2f2fd729002a01d6284df  ./clips/sage_attn.mp4
@@ -50,6 +50,7 @@ eb1f35973e90f645fcb84ba0bd885b4e044149a8dd89cd5fe7044ddc2d127e72  ./runs/func-cf
 91e6c3ede3e54a6f8169307a1622dfe6d0143527934f8474591fb99c9d2fc0a1  ./runs/func-cfg2-sage/env.txt
 ef5f89c3f06a743707bda65bfcc033cde177805a7b7d2b161ff392347129dc47  ./runs/func-cfg2-sage/ffprobe.txt
 518b0013b154f548fa7386242548fe5407055bf09508def4fbf0aa578507b10f  ./runs/func-cfg2-sage/gpu_memory_1s.csv
+4002624c70919d490086cff722b6f8194383c7205e0a376733bf2054d5dc10ad  ./runs/func-cfg2-sage/measured_0.mp4
 f91d292c0ed8f26d4d00c4d866401ea7b1a747bf0f45494d0324f6ec016c9c34  ./runs/func-cfg2-sage/request.json
 a49a176349b58afd7b4d92ff734c993323ba2baedc48c3a9a17d9666a7d3e864  ./runs/func-cfg2-sage/requests.jsonl
 5f97b50a6d6642a982e1dca036844db3344ff54652ff3b390957b3ed727dddd1  ./runs/func-cfg2-sage/server.log
@@ -57,6 +58,7 @@ a49a176349b58afd7b4d92ff734c993323ba2baedc48c3a9a17d9666a7d3e864  ./runs/func-cf
 16ceb9a15eef6d14732fb5156c595a4473e296331d8eba577e3ba048d255f3f6  ./runs/func-lidar-base/env.txt
 ef5f89c3f06a743707bda65bfcc033cde177805a7b7d2b161ff392347129dc47  ./runs/func-lidar-base/ffprobe.txt
 1460a7b44eab5a082af290982ccce234a74950b6d470c3573282e1aad4bbbf62  ./runs/func-lidar-base/gpu_memory_1s.csv
+d45c42a05dfc2c813288c8dadf80be5c573d2ba6d2b1d9a88f8413a6a462b834  ./runs/func-lidar-base/measured_0.mp4
 a54ff000ca0736d7f2bf1bbb5262947850d4c0b2d1d7c0aff35b45d25dcd7bb3  ./runs/func-lidar-base/request.json
 962b3d4b9a4165bca9c06bd026c6247de2e94f6df52035ffdf90d4eee3115e4e  ./runs/func-lidar-base/requests.jsonl
 d6e9aef7eec21fedee0c865289d26ec27edcc0558b53ea454cac496a36bfd157  ./runs/func-lidar-base/server.log
@@ -65,6 +67,7 @@ dbd3a5986f1a1cb100edb11d44fb3734fed3af07d94f94925e4347983e6dd8e5  ./runs/func-li
 debe72f3ccce4f4d832d308cf57bf1fa091086d90e6d802e6b06613fe898f6ca  ./runs/func-lidar-sage/env.txt
 ef5f89c3f06a743707bda65bfcc033cde177805a7b7d2b161ff392347129dc47  ./runs/func-lidar-sage/ffprobe.txt
 376f302521fa4260587dd2b5d7fa08eed71456a8836daf7827d230316cc9fde1  ./runs/func-lidar-sage/gpu_memory_1s.csv
+b39701815fe95e6e5d62382e0d3b37a0bf63d187916d9b980c68a891440824aa  ./runs/func-lidar-sage/measured_0.mp4
 a54ff000ca0736d7f2bf1bbb5262947850d4c0b2d1d7c0aff35b45d25dcd7bb3  ./runs/func-lidar-sage/request.json
 bd1d17b6597c9c8916c1dd828bde93587192c7210e419b134d035856095130f4  ./runs/func-lidar-sage/requests.jsonl
 1dc57578cbe38d80e9d22da33e87229018cee407b3699016d04394891879cf3b  ./runs/func-lidar-sage/server.log
@@ -72,6 +75,7 @@ bd1d17b6597c9c8916c1dd828bde93587192c7210e419b134d035856095130f4  ./runs/func-li
 4ae6fe40f380ee19a205ae5ee8ed85b4aec217bb89821554deec89bf5157083e  ./runs/func-sp2-base/env.txt
 ef5f89c3f06a743707bda65bfcc033cde177805a7b7d2b161ff392347129dc47  ./runs/func-sp2-base/ffprobe.txt
 26413ad236e58e3ee35fd1aebe6420bba4c1ce6997c99a49a8d7a28f2bc58b6b  ./runs/func-sp2-base/gpu_memory_1s.csv
+d50b2d91447820c0d206f1c8cb136d6f4ec626ef072f21e574b6a0b368bbe4da  ./runs/func-sp2-base/measured_0.mp4
 f91d292c0ed8f26d4d00c4d866401ea7b1a747bf0f45494d0324f6ec016c9c34  ./runs/func-sp2-base/request.json
 8e5b0ab3bd23006c037cb099feeb7ea7884b7b49e03b2958a104048b1ef8d7db  ./runs/func-sp2-base/requests.jsonl
 4e62e16aa70d67960427b6a1011a399b43e131d1df437515ed08b0a804d5f9aa  ./runs/func-sp2-base/server.log
@@ -80,6 +84,7 @@ eb1f35973e90f645fcb84ba0bd885b4e044149a8dd89cd5fe7044ddc2d127e72  ./runs/func-sp
 76ff98f27ea1e8198b393ebea98f621dbc0468e778767c4c6bfdbcb4efe3217e  ./runs/func-sp2-sage/env.txt
 ef5f89c3f06a743707bda65bfcc033cde177805a7b7d2b161ff392347129dc47  ./runs/func-sp2-sage/ffprobe.txt
 a07eac7fe1d11d5be4ce4f8cb6a399aca9d11897989865290b43548596b8cc2f  ./runs/func-sp2-sage/gpu_memory_1s.csv
+4002624c70919d490086cff722b6f8194383c7205e0a376733bf2054d5dc10ad  ./runs/func-sp2-sage/measured_0.mp4
 f91d292c0ed8f26d4d00c4d866401ea7b1a747bf0f45494d0324f6ec016c9c34  ./runs/func-sp2-sage/request.json
 499dd5bce798883b9004d5b9b8d17ad2f5ec766ed9622afb1897f702e1022eaf  ./runs/func-sp2-sage/requests.jsonl
 7f403272d83bb8c41abc645eb83a5f5ea53c31a21a63591b5b4b0c2ff342b1e4  ./runs/func-sp2-sage/server.log

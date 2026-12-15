@@ -1,0 +1,38 @@
+diff --git a/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py b/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
+index 8be62030..ddcad2c6 100644
+--- a/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
++++ b/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
+@@ -745,6 +745,20 @@ class Cosmos3MultiviewPipeline(MultiviewVaeMixin, Cosmos3OmniDiffusersPipeline):
+             generator=generator,
+             injected_latents=injected_latents,
+         )
++        import hashlib as _hl
++
++        def _pr4_sha(t):
++            return None if t is None else _hl.sha256(t.detach().contiguous().cpu().view(torch.uint8).numpy().tobytes()).hexdigest()
++
++        _rank = getattr(self._vae_scheduler, 'rank', -1)
++        _cond = sorted(condition_indexes)
++        logger.warning(
++            "PR4INSTR latents grid_rank=%d condition_indexes=%s vision_cond_frames=%s condition_latents=%s control=%s initial_latents=%s",
++            _rank, _cond, _pr4_sha(vision_latents[:, :, _cond] if vision_latents is not None and _cond else None),
++            _pr4_sha(condition_latents), _pr4_sha(control_latents), _pr4_sha(latents),
++        )
++        for _i in _cond:
++            logger.warning("PR4INSTR frame grid_rank=%d index=%d sha=%s", _rank, _i, _pr4_sha(vision_latents[:, :, _i]))
+         del vision_latents
+         if control_latents is not None and control_latents.shape != latents.shape:
+             raise ValueError(
+diff --git a/vllm_omni/diffusion/models/cosmos3/vae_owner.py b/vllm_omni/diffusion/models/cosmos3/vae_owner.py
+index 90d0e7f7..251a1486 100644
+--- a/vllm_omni/diffusion/models/cosmos3/vae_owner.py
++++ b/vllm_omni/diffusion/models/cosmos3/vae_owner.py
+@@ -90,6 +90,8 @@ class OwnerScheduler:
+         """
+         distributed = self.distributed and len(tasks) > 1
+         order, owners = _place(tasks, self.sp.world_size, self.cfg.world_size) if distributed else (tasks, None)
++        logger.warning("PR4INSTR owners grid_rank=%d tasks=%s", self.rank,
++                       [(t.key, owners[t.key] if owners else self.rank, tuple(t.shape)) for t in order])
+         mine = [task for task in order if owners is None or owners[task.key] == self.rank]
+         results = {}
+         failures: list[tuple[str, Exception]] = []

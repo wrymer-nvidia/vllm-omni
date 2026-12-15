@@ -17,3 +17,22 @@ holds `measured_0.mp4` (the other requests of the run have the same sha256, see 
 records. `gates_base.log` and `gates_head.log` are the unit-test, lint and type-check runs.
 `scripts/` holds the launch, queue, gate and build scripts with local paths replaced; `queue.sh` sets
 the image and commit that `launch.sh` defaults would otherwise name.
+
+## Multi-GPU owner change (`multi-gpu-cfg2/`)
+
+Added for the review question whether the shorter vision tasks, which move to other owner ranks,
+still give the same conditioned latents and output. Same base `ea2941630adf` and head `466ec012e5b0`,
+two NVIDIA H100 80GB, `--num-gpus 2 --cfg-parallel-size 2 --enforce-eager` (SP=1 x CFG=2 grid), the
+request above (3 cameras, 201 frames, 832x480, seed 0, default conditioning prefix). Base and head
+each run on an image built from their own commit (`scripts/build.sh`), one server at a time, base first.
+
+| Directory | Code | Steps | Warm-up + measured |
+|---|---|---|---|
+| `eager-s35-base`, `eager-s35-head` | image as built | 35 | 1 + 2 |
+| `instr-s2-base`, `instr-s2-head` | image + `instrumentation.diff` (same 16 lines on both sides) | 2 | 1 + 1 |
+
+The instrumented servers log, on every grid rank, the owner of each VAE task (`PR4INSTR owners`) and
+sha256 of the conditioned vision latent frames, `condition_latents`, the control latents and the
+initial latents (`PR4INSTR latents`, `PR4INSTR frame`). `compare.txt` is `scripts/compare.py` over
+these four runs: owner maps differ (base: vision/0,1,2 on ranks 0,1,0; head: all on rank 1), latent
+hashes are equal between base and head and between ranks, and every MP4 of a pair has the same sha256.

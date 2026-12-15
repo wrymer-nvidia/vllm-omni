@@ -1,0 +1,21 @@
+== instr-s2-base vs instr-s2-head
+  measured_0.mp4: base 3c75a82502a22894  head 3c75a82502a22894
+  warmup_0.mp4: base 3c75a82502a22894  head 3c75a82502a22894
+  all measured MP4s identical across base and head: True
+  base rank 0 owners (last request): [('vision/0', 0, (1, 48, 51, 30, 52)), ('vision/1', 1, (1, 48, 51, 30, 52)), ('vision/2', 0, (1, 48, 51, 30, 52)), ('control/0', 1, (1, 48, 51, 30, 52)), ('control/1', 0, (1, 48, 51, 30, 52)), ('control/2', 1, (1, 48, 51, 30, 52))]
+  base rank 1 owners (last request): [('vision/0', 0, (1, 48, 51, 30, 52)), ('vision/1', 1, (1, 48, 51, 30, 52)), ('vision/2', 0, (1, 48, 51, 30, 52)), ('control/0', 1, (1, 48, 51, 30, 52)), ('control/1', 0, (1, 48, 51, 30, 52)), ('control/2', 1, (1, 48, 51, 30, 52))]
+  head rank 0 owners (last request): [('control/0', 0, (1, 48, 51, 30, 52)), ('control/1', 1, (1, 48, 51, 30, 52)), ('control/2', 0, (1, 48, 51, 30, 52)), ('vision/0', 1, (1, 48, 2, 30, 52)), ('vision/1', 1, (1, 48, 2, 30, 52)), ('vision/2', 1, (1, 48, 2, 30, 52))]
+  head rank 1 owners (last request): [('control/0', 0, (1, 48, 51, 30, 52)), ('control/1', 1, (1, 48, 51, 30, 52)), ('control/2', 0, (1, 48, 51, 30, 52)), ('vision/0', 1, (1, 48, 2, 30, 52)), ('vision/1', 1, (1, 48, 2, 30, 52)), ('vision/2', 1, (1, 48, 2, 30, 52))]
+  rank 0 requests base=2 head=2
+    request 0: latent hashes equal: True
+    request 1: latent hashes equal: True
+  rank 1 requests base=2 head=2
+    request 0: latent hashes equal: True
+    request 1: latent hashes equal: True
+  latent hashes equal across ranks within each server: True
+== eager-s35-base vs eager-s35-head
+  measured_0.mp4: base cb949184ada9a1ac  head cb949184ada9a1ac
+  measured_1.mp4: base cb949184ada9a1ac  head cb949184ada9a1ac
+  warmup_0.mp4: base cb949184ada9a1ac  head cb949184ada9a1ac
+  all measured MP4s identical across base and head: True
+PASS

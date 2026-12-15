@@ -1,0 +1,114 @@
+diff --git a/vllm_omni/diffusion/models/cosmos3/multiview_maskless_attention.py b/vllm_omni/diffusion/models/cosmos3/multiview_maskless_attention.py
+index 82dbce8..80604db 100644
+--- a/vllm_omni/diffusion/models/cosmos3/multiview_maskless_attention.py
++++ b/vllm_omni/diffusion/models/cosmos3/multiview_maskless_attention.py
+@@ -148,7 +148,9 @@ def _segment_bounds(cu_seqlens: torch.Tensor, max_seqlen: int, total: int) -> li
+     return cu_seqlens.tolist()
+ 
+ 
+-def make_segment_lse_kernel(dense_attention: Callable[..., tuple[torch.Tensor, torch.Tensor]]) -> PassKernel:
++def make_segment_lse_kernel(
++    dense_attention: Callable[[torch.Tensor, torch.Tensor, torch.Tensor, float], tuple[torch.Tensor, torch.Tensor]],
++) -> PassKernel:
+     """Adapt a dense attention that returns LSE to the varlen pass-kernel contract.
+ 
+     ``dense_attention(q, k, v, scale)`` takes ``[1, L, H, D]`` tensors and returns
+@@ -181,7 +183,7 @@ def make_segment_lse_kernel(dense_attention: Callable[..., tuple[torch.Tensor, t
+ 
+ 
+ def _make_sage_kernel() -> PassKernel:
+-    """Build the SageAttention 2.2 same-view pass kernel; its INT8 QK and FP8 PV make the pass approximate."""
++    """Build the SageAttention 2.2 same-view pass kernel; its quantized attention makes the pass approximate."""
+     from vllm_omni.diffusion.attention.backends.sage_attn import sageattn
+ 
+     def dense_attention(
+@@ -384,9 +386,8 @@ def _maskless_attention_impl(
+         kernel_name = resolve_maskless_kernel()
+     kernel = get_pass_kernel(kernel_name)
+     same_view_fa3 = bidirectional and kernel_name == "fa3"
+-    same_view_kernel = get_pass_kernel("fa3_single_split") if same_view_fa3 else kernel
+-    if same_view_sage:
+-        same_view_kernel = get_pass_kernel("sage")
++    same_view_name = "sage" if same_view_sage else "fa3_single_split" if same_view_fa3 else kernel_name
++    same_view_kernel = get_pass_kernel(same_view_name)
+     fused_merge = same_view_fa3 and q.device.type == "cuda"
+     direct_merge = None
+     if fused_merge:
+diff --git a/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py b/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
+index e4da051..cf20e5c 100644
+--- a/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
++++ b/vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
+@@ -21,7 +21,7 @@ from diffusers.utils.torch_utils import randn_tensor
+ from diffusers.video_processor import VideoProcessor
+ from vllm.logger import init_logger
+ 
+-from vllm_omni.diffusion.data import DiffusionOutput, OmniDiffusionConfig
++from vllm_omni.diffusion.data import AttentionSpec, DiffusionOutput, OmniDiffusionConfig
+ from vllm_omni.diffusion.worker.request_batch import DiffusionRequestBatch
+ from vllm_omni.model_extras.cosmos3 import (
+     COSMOS3_MULTIVIEW_FRAME_RATE_FIELDS,
+@@ -414,6 +414,31 @@ def _validate_multiview_cache_backend(od_config: OmniDiffusionConfig) -> None:
+         )
+ 
+ 
++def _warn_ignored_generation_attention(od_config: OmniDiffusionConfig, multiview_backend: str) -> None:
++    """Warn when the ``cosmos3.gen`` attention spec selects something the multiview generation attention ignores."""
++    attention_config = od_config.diffusion_attention_config
++    if attention_config.strategy is not None:
++        return
++    spec, source = attention_config.resolve_with_source("cosmos3.gen", "self")
++    if spec is None:
++        return
++    selected = spec.backend.upper() if isinstance(spec, AttentionSpec) else spec.name
++    if selected == "FLASH_ATTN" or (selected == "SAGE_ATTN" and multiview_backend == "maskless"):
++        return
++    if selected == "SAGE_ATTN":
++        logger.warning(
++            "Cosmos3 multiview applies SAGE_ATTN (%s) only with the maskless backend; the %s backend ignores it.",
++            source,
++            multiview_backend,
++        )
++        return
++    logger.warning(
++        "Cosmos3 multiview generation attention ignores %s (%s); only SAGE_ATTN with the maskless backend changes it.",
++        selected,
++        source,
++    )
++
++
+ class Cosmos3MultiviewPipeline(MultiviewVaeMixin, Cosmos3OmniDiffusersPipeline):
+     """Joint camera/LiDAR and camera-only generation with checkpoint-owned view layouts."""
+ 
+@@ -461,6 +486,7 @@ class Cosmos3MultiviewPipeline(MultiviewVaeMixin, Cosmos3OmniDiffusersPipeline):
+         if od_config.enable_session_state_manager:
+             raise ValueError("Cosmos3-Nano-Transfer-Auto does not support enable_session_state_manager.")
+         _validate_multiview_cache_backend(od_config)
++        _warn_ignored_generation_attention(od_config, resolved_backend)
+         super().__init__(od_config=od_config, prefix=prefix)
+         if self.device.type != "cuda":
+             raise ValueError("Cosmos3-Nano-Transfer-Auto requires CUDA for multiview attention.")
+diff --git a/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_multiview.py b/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_multiview.py
+index 08aba17..782707d 100644
+--- a/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_multiview.py
++++ b/vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_multiview.py
+@@ -12,7 +12,7 @@ import torch
+ from torch import nn
+ from vllm.distributed import tensor_model_parallel_all_reduce
+ 
+-from vllm_omni.diffusion.attention.selector import get_attn_backend_for_role
++from vllm_omni.diffusion.data import AttentionSpec
+ 
+ from .multiview_attention import multiview_attention
+ from .multiview_flex_attention import (
+@@ -176,8 +176,9 @@ class Cosmos3MultiviewVFMTransformer(Cosmos3VFMTransformer):
+             )
+         deployment = _tf_config_get(od_config.tf_model_config, "multiview", {})
+         super().__init__(*args, **kwargs)
+-        gen_backend, _ = get_attn_backend_for_role("cosmos3.gen", self.head_dim, attention_config, "self")
+-        self._maskless_kernel = "sage" if gen_backend.get_name() == "SAGE_ATTN" else None
++        gen_spec = attention_config.resolve_with_source("cosmos3.gen", "self")[0] if attention_config else None
++        sage_selected = isinstance(gen_spec, AttentionSpec) and gen_spec.backend.upper() == "SAGE_ATTN"
++        self._maskless_kernel = "sage" if sage_selected else None
+         self.lidar_config = _tf_config_get(deployment, "lidar", None)
+         self.lidar_patch_hw: tuple[int, int]
+         if self.lidar_config is not None:

@@ -1,0 +1,34 @@
+{
+ "reference": "gpu0-base",
+ "other": "gpu0-head-sage",
+ "frames_total": 603,
+ "frames_per_camera": 201,
+ "height": 480,
+ "width": 832,
+ "identical_frames": 0,
+ "cameras": [
+  {
+   "camera": 0,
+   "psnr_mean_db": 22.50571990557528,
+   "psnr_min_db": 19.98966988899157,
+   "psnr_min_frame": 98,
+   "psnr_pooled_db": 22.322700562815733
+  },
+  {
+   "camera": 1,
+   "psnr_mean_db": 22.2933790987721,
+   "psnr_min_db": 16.995134520103367,
+   "psnr_min_frame": 38,
+   "psnr_pooled_db": 21.155353614617354
+  },
+  {
+   "camera": 2,
+   "psnr_mean_db": 23.145702179018656,
+   "psnr_min_db": 20.51524011828652,
+   "psnr_min_frame": 54,
+   "psnr_pooled_db": 22.899019884493907
+  }
+ ],
+ "all_cameras_psnr_mean_db": 22.648267061122013,
+ "all_cameras_psnr_min_db": 16.995134520103367
+}

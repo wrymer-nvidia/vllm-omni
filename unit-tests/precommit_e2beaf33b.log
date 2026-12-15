@@ -1,0 +1,14 @@
+files: docs/design/feature/offloader/layerwise_offload.md docs/user_guide/diffusion/offloader/layerwise_offload.md tests/diffusion/models/cosmos3/test_multiview_vae.py vllm_omni/diffusion/distributed/autoencoders/autoencoder_kl_wan.py vllm_omni/diffusion/models/cosmos3/lidar_vae.py vllm_omni/diffusion/models/cosmos3/multiview_vae.py vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3_multiview.py
+check_torch_cuda rc=0
+check_forbidden_imports rc=0
+check_spdx_header rc=0
+check_test_marks rc=0
+All checks passed!
+ruff check rc=0
+5 files already formatted
+ruff format rc=0
+Success: no issues found in 1 source file
+Success: no issues found in 1 source file
+$ mypy --python-version 3.12 
+$ mypy --python-version 3.12 --follow-imports skip tests
+mypy exit=0

@@ -1,0 +1,88 @@
+== pr5e-3cam-s35-lw-2-head
+(DiffusionWorker pid=47) INFO 12-10 14:32:59 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=47) INFO 12-10 14:32:59 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 14:33:00 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 14:33:00 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 14:33:07 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=47) INFO 12-10 14:33:14 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s35-lw-4-head
+(DiffusionWorker pid=47) INFO 12-10 15:07:51 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=47) INFO 12-10 15:07:51 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 15:07:52 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 15:07:52 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 15:07:59 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=47) INFO 12-10 15:08:06 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s35-res-head
+== pr5e-3cam-s8-eager-lw-head
+(DiffusionWorker pid=47) INFO 12-10 15:29:49 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=47) INFO 12-10 15:29:49 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 15:29:50 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 15:29:50 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=47) INFO 12-10 15:29:58 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=47) INFO 12-10 15:30:05 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s8-eager-lwl-head
+(DiffusionWorker pid=48) INFO 12-10 15:53:00 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 15:53:00 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 15:53:01 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 15:53:01 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 15:53:09 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 15:53:18 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s8-eager-lwlo-head
+(DiffusionWorker pid=48) INFO 12-10 16:13:42 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 16:13:42 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:13:43 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:13:43 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:13:50 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 16:13:58 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s8-eager-res-head
+== pr5e-3cam-s8-prof-lw-head
+(DiffusionWorker pid=48) INFO 12-10 16:46:43 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 16:46:43 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:46:44 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:46:44 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:46:51 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 16:46:59 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-7cam-s8-lw-head
+(DiffusionWorker pid=48) INFO 12-10 16:33:09 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 16:33:10 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:33:10 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:33:11 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 16:33:18 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 16:33:25 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-smoke-lw-head
+(DiffusionWorker pid=48) INFO 12-10 14:13:28 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 14:13:28 [component_utils.py:156] Prepared lidar_encoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 14:13:28 [component_utils.py:156] Prepared vae for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 14:13:29 [component_utils.py:156] Prepared lidar_decoder for pipeline-managed staged offload
+(DiffusionWorker pid=48) INFO 12-10 14:13:36 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 14:13:43 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s35-lw-1-base
+(DiffusionWorker pid=48) INFO 12-10 14:15:28 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 14:15:35 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 14:15:42 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s35-lw-3-base
+(DiffusionWorker pid=48) INFO 12-10 14:50:25 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 14:50:32 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 14:50:39 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s35-res-base
+== pr5e-3cam-s8-eager-lw-base
+(DiffusionWorker pid=48) INFO 12-10 15:25:16 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 15:25:24 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 15:25:32 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s8-eager-lwl-base
+(DiffusionWorker pid=48) INFO 12-10 15:42:48 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 15:42:56 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 15:43:04 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s8-eager-lwlo-base
+(DiffusionWorker pid=48) INFO 12-10 16:03:16 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 16:03:24 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 16:03:30 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-3cam-s8-eager-res-base
+== pr5e-3cam-s8-prof-lw-base
+(DiffusionWorker pid=48) INFO 12-10 16:42:24 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 16:42:31 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 16:42:39 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5e-7cam-s8-lw-base
+(DiffusionWorker pid=48) INFO 12-10 16:24:05 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
+(DiffusionWorker pid=48) INFO 12-10 16:24:13 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+(DiffusionWorker pid=48) INFO 12-10 16:24:20 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)

@@ -1,0 +1,86 @@
+/t/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+W1210 14:07:38.403000 7 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+/t/vllm_omni/__init__.py False
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: 16 warnings
+  /usr/local/lib/python3.12/dist-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+vllm_omni/protocol/realtime/audio.py:17
+  /t/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_multiview_seacache_runs_real_preprocess_and_matches_forward@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+tests/diffusion/models/cosmos3/test_multiview_attention.py::test_triton_attention_numerically_matches_dense_on_cpu@file:/t/tests/diffusion/models/cosmos3/test_multiview_attention.py
+tests/diffusion/models/cosmos3/test_multiview_maskless_attention.py::test_maskless_matches_triton_flex_on_cpu@file:/t/tests/diffusion/models/cosmos3/test_multiview_maskless_attention.py
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py::test_multiview_transfer_loop_runs_seacache_backend_per_cfg_branch@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py
+  /usr/local/lib/python3.12/dist-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+  
+  SOLUTION: Use torch.compile(flex_attention)(...)
+  
+  If you want to debug your score_mod/mask_mod, you can set:
+  torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+  
+  This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+    _warn_once(
+
+tests/diffusion/models/cosmos3/test_cosmos3_sound_tokenizer.py::test_avae_uses_diffusers_decoder_state_dict_layout@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_sound_tokenizer.py
+  /usr/local/lib/python3.12/dist-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+    WeightNorm.apply(module, name, dim)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_attention_strategy.py::test_nano_mixed60_recipe@serial
+FAILED tests/diffusion/offloader/test_diffusion_cpu_offload.py::test_cpu_offload_diffusion_model[stabilityai/stable-audio-open-1.0]@serial
+FAILED tests/diffusion/offloader/test_diffusion_cpu_offload.py::test_cpu_offload_diffusion_model[riverclouds/qwen_image_random]@serial
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_edge_und_and_gen_use_relu2_and_no_und_qk_norm@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_edge_creates_gen_k_norm_when_enabled@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_edge_supports_no_gen_qk_norm_variant@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_qwen_gen_mlp_remains_gated@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-full-False]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-full-True]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-pre_sharded-False]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[False-pre_sharded-True]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-full-False]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-full-True]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-pre_sharded-False]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_releases_blocks_only_for_pre_sharded_hsdp[True-pre_sharded-True]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_pre_sharded_meta_processing_accepts_real_unquantized_blocks[False]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_cosmos3_pre_sharded_meta_processing_accepts_real_unquantized_blocks[True]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_transformer_builds_full_layer_replica_without_pp_init@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_model_cpu_offload_rejects_pipeline_parallel@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_build_pp_intermediate_tensors_sends_und_cache_on_first_step_only@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.pyW1210 14:07:47.142000 100 torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_maybe_load_und_cache_and_prep_sizes_from_pp_intermediate_tensors@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_transformer.py::test_run_gen_layers_rejects_cache_dit_wrapper_under_pp@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+FAILED tests/diffusion/models/cosmos3/test_cosmos3_strategy_ulysses.py::test_strategy_ulysses_two_rank_parity[cpu-none]@file:/t/tests/diffusion/models/cosmos3/test_cosmos3_strategy_ulysses.py
+FAILED tests/diffusion/offloader/test_diffusion_layerwise_offload.py::test_layerwise_offload_diffusion_model[riverclouds/qwen_image_random]@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_packed_offload_preserves_values_aliases_and_layouts@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_packed_offload_uses_less_live_allocator_backing@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_packed_copy_failure_synchronizes_without_rebinding@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_packed_allocation_failure_falls_back_without_rebinding@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_stager_allocation_failure_uses_separate_pinned_masters@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_packed_rebind_failure_rolls_back_committed_tensors@serial
+FAILED tests/diffusion/offloader/test_packed_pinned_residency.py::test_rocm_module_stager_packs_pinned_masters@serial
+31 failed, 1424 passed, 72 skipped, 158 warnings in 103.63s (0:01:43)

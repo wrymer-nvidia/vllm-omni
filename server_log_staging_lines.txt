@@ -86,3 +86,41 @@
 (DiffusionWorker pid=48) INFO 12-10 16:24:05 [__init__.py:187] Enabling offloader backend: LayerWiseOffloadBackend
 (DiffusionWorker pid=48) INFO 12-10 16:24:13 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
 (DiffusionWorker pid=48) INFO 12-10 16:24:20 [layerwise_backend.py:479] Layer-wise offloading enabled on 36 layers (blocks)
+== pr5m-cfg2-eager-lw-head
+[0;36m(DiffusionWorker_CFG1 pid=507)[0;0m [32mINFO[0m [90m12-15 16:13:40[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_CFG0 pid=506)[0;0m [32mINFO[0m [90m12-15 16:13:40[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_CFG0 pid=506)[0;0m [32mINFO[0m [90m12-15 16:13:40[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG1 pid=507)[0;0m [32mINFO[0m [90m12-15 16:13:40[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG0 pid=506)[0;0m [32mINFO[0m [90m12-15 16:13:41[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG1 pid=507)[0;0m [32mINFO[0m [90m12-15 16:13:42[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG1 pid=507)[0;0m [32mINFO[0m [90m12-15 16:13:42[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG0 pid=506)[0;0m [32mINFO[0m [90m12-15 16:13:42[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+== pr5m-usp2-eager-lw-head
+[0;36m(DiffusionWorker_SP0 pid=503)[0;0m [32mINFO[0m [90m12-15 17:03:15[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_SP1 pid=504)[0;0m [32mINFO[0m [90m12-15 17:03:16[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_SP1 pid=504)[0;0m [32mINFO[0m [90m12-15 17:03:16[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP0 pid=503)[0;0m [32mINFO[0m [90m12-15 17:03:17[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP1 pid=504)[0;0m [32mINFO[0m [90m12-15 17:03:18[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP0 pid=503)[0;0m [32mINFO[0m [90m12-15 17:03:18[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP1 pid=504)[0;0m [32mINFO[0m [90m12-15 17:03:18[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP0 pid=503)[0;0m [32mINFO[0m [90m12-15 17:03:18[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+== pr5m-cfg2-eager-lwlo-head
+[0;36m(DiffusionWorker_CFG0 pid=489)[0;0m [32mINFO[0m [90m12-15 18:33:48[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_CFG1 pid=490)[0;0m [32mINFO[0m [90m12-15 18:33:48[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_CFG0 pid=489)[0;0m [32mINFO[0m [90m12-15 18:33:48[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG1 pid=490)[0;0m [32mINFO[0m [90m12-15 18:33:48[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG0 pid=489)[0;0m [32mINFO[0m [90m12-15 18:33:49[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG1 pid=490)[0;0m [32mINFO[0m [90m12-15 18:33:49[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG0 pid=489)[0;0m [32mINFO[0m [90m12-15 18:33:49[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_CFG1 pid=490)[0;0m [32mINFO[0m [90m12-15 18:33:49[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+== pr5m-usp2-eager-dlo-head
+[0;36m(DiffusionWorker_SP0 pid=485)[0;0m [32mINFO[0m [90m12-16 10:33:14[0m [90m[__init__.py:187][0m Enabling offloader backend: DistributedLayerwiseOffloadBackend
+[0;36m(DiffusionWorker_SP1 pid=486)[0;0m [32mINFO[0m [90m12-16 10:33:14[0m [90m[__init__.py:187][0m Enabling offloader backend: DistributedLayerwiseOffloadBackend
+[0;36m(DiffusionWorker_SP0 pid=485)[0;0m [32mINFO[0m [90m12-16 10:33:14[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP1 pid=486)[0;0m [32mINFO[0m [90m12-16 10:33:14[0m [90m[component_utils.py:156][0m Prepared lidar_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP0 pid=485)[0;0m [32mINFO[0m [90m12-16 10:33:15[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP1 pid=486)[0;0m [32mINFO[0m [90m12-16 10:33:15[0m [90m[component_utils.py:156][0m Prepared vae for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP0 pid=485)[0;0m [32mINFO[0m [90m12-16 10:33:15[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP1 pid=486)[0;0m [32mINFO[0m [90m12-16 10:33:15[0m [90m[component_utils.py:156][0m Prepared lidar_decoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP0 pid=485)[0;0m [32mINFO[0m [90m12-16 10:33:15[0m [90m[component_utils.py:156][0m Prepared transformer.language_model.embed_tokens for pipeline-managed staged offload
+[0;36m(DiffusionWorker_SP1 pid=486)[0;0m [32mINFO[0m [90m12-16 10:33:15[0m [90m[component_utils.py:156][0m Prepared transformer.language_model.embed_tokens for pipeline-managed staged offload

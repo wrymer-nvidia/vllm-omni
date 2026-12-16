@@ -9,11 +9,14 @@ Opt-in SageAttention 2.2 kernel for the same-view pass of `Cosmos3MultiviewPipel
 | --- | --- |
 | Base | `6435c04434bc572723ea336556a4293ad2d63bec` (`main`) |
 | Measured commit | `082e1312f4bb153b85fc3a3c890ee782f894adef` |
-| PR head | `0211ffad5089c6e8a65a9095ad4c251108152f6e` |
+| PR head | `6ad12db889a8b62832cacb6887e47760a13f5303` |
 
-The three commits after the measured commit share the `cosmos3.gen` backend lookup between the kernel
-selection and the load-time warning, reject the `sage` kernel outside the multiview op, add tests, reword
-the docs and add a note to the recipe. They do not change the attention computation.
+The commits after the measured commit share the `cosmos3.gen` backend lookup between the kernel selection
+and the load-time warning, reject the `sage` kernel outside the multiview op, add tests, move the user note
+to the recipe, and read ragged same-view segment offsets from the device once instead of twice. For uniform
+segments (camera-only requests, as in the timed runs) the attention computation is unchanged:
+`runs/head-6ad12db-smoke-sage` at the PR head and `runs/measured-082e131-smoke-sage` at the measured commit
+produce the same file.
 
 ## What each artifact was produced on
 
@@ -21,7 +24,10 @@ the docs and add a note to the recipe. They do not change the attention computat
 | --- | --- | --- |
 | `runs/gpu*-base`, `runs/gpu*-base-sage-global`, `runs/eager-base`, `clips/base.mp4`, `clips/base_with_sage_attn_flag.mp4` | base `6435c0443` | built from the base commit, id `36c09afbbd6f…` |
 | `runs/gpu*-head-off`, `runs/gpu*-head-sage-gen`, `runs/gpu*-head-sage`, `runs/eager-head-off`, `clips/sage_attn_generation_only.mp4`, `clips/sage_attn.mp4`, `pair_videos/` | measured commit `082e1312f` | built from that commit, id `5ee06a664c30…` |
-| `test_logs/` | `e6e81d9f8` (the PR head without its last, recipe-only commit) and base `6435c0443`, checkout mounted over the `5ee06a664c30…` image | |
+| `test_logs/` | base `6435c0443`, `e6e81d9f8` and, for `unittest_head_6ad12db_gpu.log`, the PR head; checkout mounted over the `5ee06a664c30…` image | |
+| `runs/head-6ad12db-*`, `ragged_profile/after_single_read.json` | PR head `6ad12db88`, checkout mounted over the `5ee06a664c30…` image | |
+| `runs/measured-082e131-smoke-sage` | measured commit `082e1312f` | built from that commit, id `5ee06a664c30…` |
+| `ragged_profile/before_783dcd7.json` | `783dcd730`, the commit before the single read, mounted over the same image | |
 | `runs/func-sp2-sage`, `runs/func-cfg2-sage` | `vllm_omni/` identical to the measured commit, mounted over an image built from `060840446` | id `85396f92db0f…` |
 | `runs/func-lidar-sage`, `runs/func-7cam720p-s6-sage` | `060840446` plus the load-time warning (`code.diff` in each run), mounted over the same image | id `85396f92db0f…` |
 | `runs/func-*-base` | base `6435c0443` | built from the base commit on the second node, id `3483e6008c66…` |
@@ -53,6 +59,7 @@ Every image has SageAttention 2.2 (`eed55afe`) installed on top with `harness/in
 | `runs/<run>/` | `requests.jsonl` (wall time, `X-Inference-Time-S`, `X-Peak-Memory-MB`, `X-Stage-Durations`, output SHA-256 per request), `server.log`, `env.txt`, `request.json`, `ffprobe.txt`, `gpu_memory_1s.csv`, `sha256.txt`. The LiDAR, Ulysses and CFG-parallel `func-*` runs also hold their output `measured_0.mp4`. |
 | `runs/psnr.json` | Per-camera PSNR on decoded frames for the pairs quoted below. |
 | `test_logs/` | Unit-test and pre-commit output; each log starts with the commit and the command. |
+| `ragged_profile/` | Script and results for the host reads on the camera + LiDAR same-view path. |
 | `harness/` | Client, server wrapper, launcher, queue scripts, PSNR script, SageAttention install, pair-video recipe. |
 | `SHA256SUMS` | Checksums of every file. |
 
@@ -109,24 +116,49 @@ default-kernel sample; the clips are the quality artifact.
 
 | Log | Result |
 | --- | --- |
-| `unittest_head_gpu.log` (H200, `sageattention` installed) | 325 passed |
+| `unittest_head_6ad12db_gpu.log` (PR head) and `unittest_head_gpu.log` (`e6e81d9f8`), H200, `sageattention` installed | 325 passed each |
 | `unittest_base_gpu.log` | 310 passed |
 | `unittest_head_gpu_pipeline_subset.log` | 44 passed |
 | `unittest_head_cpu.log`, `unittest_base_cpu.log` (GPUs hidden) | 297 and 283 passed; the same 19 tests fail on both for lack of a CUDA device |
 | `precommit_head.log` | repository pre-commit scripts, `ruff check`, `ruff format --check` pass; mypy reports 3 errors on lines of `test_cosmos3_pipeline.py` that the PR does not touch |
 
+### PR head against the measured commit
+
+Same request and node, `--diffusion-attention-backend SAGE_ATTN`, 57 frames, 4 steps, compiled mode.
+
+| Run | Code | Output |
+| --- | --- | --- |
+| `measured-082e131-smoke-sage` | measured commit, image code | `575e97f33bfe…` |
+| `head-6ad12db-smoke-sage` | PR head | `575e97f33bfe…` |
+
+### Ragged same-view segments (camera + LiDAR)
+
+`ragged_profile/profile_ragged_same_view.py` runs the full maskless attention 36 times on three camera
+views and one LiDAR view of a different length (segments of 6240, 6240, 6240 and 7168 tokens, BF16), with the
+same-view pass on SageAttention.
+
+| Code | Device reads of segment offsets per 36 calls | Wall time of 36 calls |
+| --- | --- | --- |
+| `783dcd730` | 72 | 0.260 s |
+| PR head | 36 | 0.261 s |
+| PR head with host offsets supplied to the kernel | 0 | 0.255 s |
+
+`runs/head-6ad12db-lidar-sage` is a LiDAR request served by the PR head (29 frames, 4 steps, 14.2 s,
+40,074 MB).
+
 ### Functional checks
 
-One request each after a warm-up, on a second H200 node, on the code listed in the table at the top.
+One request each after a warm-up, on a second H200 node, on the code listed in the table at the top. These
+show that the paths generate; the seven-camera pair is not a verified comparison and its timings are not
+quoted, because its outputs cannot be included.
 
 | Case | Request | Base | `SAGE_ATTN` |
 | --- | --- | --- | --- |
 | LiDAR control, 3 cameras (`func-lidar-*`) | 29 frames, 4 steps | 14.7 s, 40,074 MB | 14.4 s, 40,074 MB |
 | 2 GPUs, Ulysses degree 2 strict (`func-sp2-*`) | 29 frames, 4 steps | 4.5 s, 36,474 MB per GPU | 4.7 s, 36,474 MB per GPU |
 | 2 GPUs, CFG parallel 2 (`func-cfg2-sage`) | 29 frames, 4 steps | not run | 4.3 s, 36,426 MB per GPU |
-| 7 cameras, 1280x720 (`func-7cam720p-s6-*`) | 201 frames, 6 steps | 1024.0 s, 77,414 MB | 901.5 s, 78,148 MB |
+| 7 cameras, 1280x720 (`func-7cam720p-s6-*`) | 201 frames, 6 steps | generates | generates |
 
-The Ulysses and CFG-parallel `SAGE_ATTN` runs produced the same file. The LiDAR and seven-camera base and
-`SAGE_ATTN` runs used different GPUs. The two seven-camera outputs are not included: they are 232.4 MB and
-231.5 MB (1407 frames at 1280x720), above the 100 MB file limit; their SHA-256 are in
-`runs/func-7cam720p-s6-*/sha256.txt`.
+The Ulysses and CFG-parallel `SAGE_ATTN` runs produced the same file. The LiDAR base and `SAGE_ATTN` runs
+used different GPUs. The two seven-camera outputs are 232.4 MB and 231.5 MB (1407 frames at 1280x720), above
+the 100 MB file limit; their SHA-256 and records are in `runs/func-7cam720p-s6-*`.

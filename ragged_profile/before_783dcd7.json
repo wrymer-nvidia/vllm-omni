@@ -1,0 +1,39 @@
+{
+ "label": "before_783dcd7",
+ "gpu": "NVIDIA H200",
+ "same_view_segment_lengths": [
+  6240,
+  6240,
+  6240,
+  7168
+ ],
+ "gen_tokens": 25888,
+ "passes": 4,
+ "layers_per_run": 36,
+ "wall_seconds_36_layers": [
+  0.2603811360022519,
+  0.2601734750205651,
+  0.25974286897690035
+ ],
+ "cuda_tolist_calls_in_36_layers": 72,
+ "cuda_tolist_seconds_in_36_layers": 0.1967209859576542,
+ "wall_seconds_36_layers_while_counting": 0.26725903298938647,
+ "profiler_rows": {
+  "aten::item": {
+   "count": 36,
+   "self_cpu_ms": 0.11339300000004641
+  },
+  "aten::_local_scalar_dense": {
+   "count": 36,
+   "self_cpu_ms": 0.020036999999991166
+  },
+  "cudaMemcpyAsync": {
+   "count": 216,
+   "self_cpu_ms": 159.77571400000005
+  },
+  "cudaStreamSynchronize": {
+   "count": 72,
+   "self_cpu_ms": 0.1897319999998599
+  }
+ }
+}

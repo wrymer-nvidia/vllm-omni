@@ -9,3 +9,6 @@
 {"ref": "pr5m-usp2-eager-lw-base", "other": "pr5m-usp2-eager-lw-head", "same_file": true, "sha": ["22ead4606d5f", "22ead4606d5f"], "frames": 603}
 {"ref": "pr5m-cfg2-eager-lwlo-base", "other": "pr5m-cfg2-eager-lwlo-head", "same_file": true, "sha": ["244a89e5902a", "244a89e5902a"], "frames": 603, "lidar_same_file": true, "lidar_sha": ["a5b9006d59e7", "a5b9006d59e7"]}
 {"ref": "pr5m-usp2-eager-dlo-base", "other": "pr5m-usp2-eager-dlo-head", "same_file": true, "sha": ["22ead4606d5f", "22ead4606d5f"], "frames": 603}
+{"ref": "pr5m-cfg2-eager-lw-node021-base", "other": "pr5m-cfg2-eager-lw-node021-head", "same_file": true, "sha": ["22ead4606d5f", "22ead4606d5f"], "frames": 603}
+{"ref": "pr5m-usp2-eager-lw-node021-base", "other": "pr5m-usp2-eager-lw-node021-head", "same_file": true, "sha": ["22ead4606d5f", "22ead4606d5f"], "frames": 603}
+{"ref": "pr5m-cfg2-eager-lwlo-node021-base", "other": "pr5m-cfg2-eager-lwlo-node021-head", "same_file": true, "sha": ["244a89e5902a", "244a89e5902a"], "frames": 603, "lidar_same_file": true, "lidar_sha": ["a5b9006d59e7", "a5b9006d59e7"]}

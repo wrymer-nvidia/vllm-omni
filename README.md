@@ -34,15 +34,19 @@ same file, so the base and head directories of a pair hold byte-identical output
 | Layerwise, eager, 8 steps, LiDAR control, LiDAR returned | `pr5e-3cam-s8-eager-lwlo-base` | `pr5e-3cam-s8-eager-lwlo-head` |
 | Layerwise, compiled, 8 steps, 7 cameras | `pr5e-7cam-s8-lw-base` | `pr5e-7cam-s8-lw-head` |
 | Layerwise, 8 steps, `--enable-diffusion-pipeline-profiler` (VAE stage times) | `pr5e-3cam-s8-prof-lw-base` | `pr5e-3cam-s8-prof-lw-head` |
-| Two GPUs, `--cfg-parallel-size 2`, layerwise, eager, 8 steps | `pr5m-cfg2-eager-lw-base` | `pr5m-cfg2-eager-lw-head` |
-| Two GPUs, `--ulysses-degree 2`, layerwise, eager, 8 steps | `pr5m-usp2-eager-lw-base` | `pr5m-usp2-eager-lw-head` |
-| Two GPUs, `--cfg-parallel-size 2`, layerwise, eager, 8 steps, LiDAR control, LiDAR returned | `pr5m-cfg2-eager-lwlo-base` | `pr5m-cfg2-eager-lwlo-head` (see below) |
+| Two GPUs, `--cfg-parallel-size 2`, layerwise, eager, 8 steps | `pr5m-cfg2-eager-lw-node021-base` | `pr5m-cfg2-eager-lw-node021-head` |
+| Two GPUs, `--ulysses-degree 2`, layerwise, eager, 8 steps | `pr5m-usp2-eager-lw-node021-base` | `pr5m-usp2-eager-lw-node021-head` |
 | Two GPUs, `--ulysses-degree 2`, `--enable-distributed-layerwise-offload`, eager, 8 steps | `pr5m-usp2-eager-dlo-base` | `pr5m-usp2-eager-dlo-head` |
+| Two GPUs, `--cfg-parallel-size 2`, layerwise, eager, 8 steps, LiDAR control, LiDAR returned | `pr5m-cfg2-eager-lwlo-node021-base` | `pr5m-cfg2-eager-lwlo-node021-head` |
 
-`pr5m-cfg2-eager-lwlo-head` stopped when the node lease ended after its warm-up and first measured request,
+The two-GPU rows above ran on one node. An earlier set of the layerwise two-GPU runs, without the
+`-node021` suffix (`pr5m-cfg2-eager-lw-*`, `pr5m-usp2-eager-lw-*`, `pr5m-cfg2-eager-lwlo-*`), ran on another
+node that was about 8 times slower for the same requests on base and on head; it is kept because its
+outputs and memory match the rows above, but its wall times are not used.
+
+In the earlier set, `pr5m-cfg2-eager-lwlo-head` stopped when the node lease ended after its warm-up and first measured request,
 so it has one measured request, no `STATUS` and no `events.txt`; its `sha256.txt`, `sha256.lidar.txt` and
-`ffprobe.txt` were computed afterwards from the files it wrote. The distributed-layerwise pair ran on a
-second two-GPU node. In `pr5m-*` files the two GPUs of a run appear as `GPU-<redacted-0>` and
+`ffprobe.txt` were computed afterwards from the files it wrote. In `pr5m-*` files the two GPUs of a run appear as `GPU-<redacted-0>` and
 `GPU-<redacted-1>`.
 
 Files in a run directory:

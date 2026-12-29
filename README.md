@@ -1,3 +1,5 @@
+**[Updated evidence for PR #11928 at 3c334ce2f](revisions/3c334ce2f/README.md)** · Six H100 runs, original outputs and regression tests. The earlier B200 comparison follows below.
+
 # Evidence: release delivered diffusion outputs while the API server is idle
 
 Records and reproduction steps for the pull request that clears loop-local references to a delivered

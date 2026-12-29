@@ -1,0 +1,35 @@
+runs/expanded-base warmup_0.mp4 455.215 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/expanded-base measured_0.mp4 440.094 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/expanded-head warmup_0.mp4 454.985 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/expanded-head measured_0.mp4 440.239 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+Measured outputs identical: True
+expanded-base done
+  ready, before the first request 1.58 | after each request +30s [24.55, 24.58] | idle end-3 24.58 | peak 40.75
+  sha ['db8c6f39c753', 'db8c6f39c753']
+expanded-head done
+  ready, before the first request 1.59 | after each request +30s [1.76, 1.76] | idle end-3 1.76 | peak 24.55
+  sha ['db8c6f39c753', 'db8c6f39c753']
+
+runs/compile-base warmup_0.mp4 431.545 e6d460d7fe61e7b8fec61a850adeabfd9f439b17789c0bfab5a94b9ea3ea20dd warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/compile-base measured_0.mp4 399.639 e6d460d7fe61e7b8fec61a850adeabfd9f439b17789c0bfab5a94b9ea3ea20dd measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/compile-head warmup_0.mp4 431.183 aa23a2e1a66133dd465945bfbf1801b440901349acfec3e10c4c2e482092d104 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/compile-head measured_0.mp4 399.348 aa23a2e1a66133dd465945bfbf1801b440901349acfec3e10c4c2e482092d104 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+Measured outputs identical: False
+compile-base done
+  ready, before the first request 1.59 | after each request +30s [24.56, 24.57] | idle end-3 24.57 | peak 37.51
+  sha ['e6d460d7fe61', 'e6d460d7fe61']
+compile-head done
+  ready, before the first request 1.58 | after each request +30s [1.75, 1.78] | idle end-3 1.78 | peak 24.54
+  sha ['aa23a2e1a661', 'aa23a2e1a661']
+
+runs/inprocess-base warmup_0.mp4 428.616 aa23a2e1a66133dd465945bfbf1801b440901349acfec3e10c4c2e482092d104 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/inprocess-base measured_0.mp4 393.869 aa23a2e1a66133dd465945bfbf1801b440901349acfec3e10c4c2e482092d104 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/inprocess-head warmup_0.mp4 428.646 aa23a2e1a66133dd465945bfbf1801b440901349acfec3e10c4c2e482092d104 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/inprocess-head measured_0.mp4 394.862 aa23a2e1a66133dd465945bfbf1801b440901349acfec3e10c4c2e482092d104 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+Measured outputs identical: True
+inprocess-base done
+  ready, before the first request 2.31 | after each request +30s [29.29, 29.27] | idle end-3 29.27 | peak 51.81
+  sha ['aa23a2e1a661', 'aa23a2e1a661']
+inprocess-head done
+  ready, before the first request 2.31 | after each request +30s [14.1, 14.07] | idle end-3 14.07 | peak 36.46
+  sha ['aa23a2e1a661', 'aa23a2e1a661']

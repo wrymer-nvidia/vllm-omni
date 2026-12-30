@@ -1,0 +1,10 @@
+base b8a226ed9315a3bceda07293efdbaa154bc8a8db
+warmup 74.012 dd31f3cd95a31d8c69891a8940317af98ec5f34425403d8ba37c8b4d644118d5 h264 aac
+measured 71.067 dd31f3cd95a31d8c69891a8940317af98ec5f34425403d8ba37c8b4d644118d5 h264 aac
+Ready, idle, peak, idle minus ready (MiB): 1566.71 5093.06 10474.27 3526.36
+head bb94a56bcddd7925e21aa283fa9d624901c64220
+warmup 74.156 dd31f3cd95a31d8c69891a8940317af98ec5f34425403d8ba37c8b4d644118d5 h264 aac
+measured 70.934 dd31f3cd95a31d8c69891a8940317af98ec5f34425403d8ba37c8b4d644118d5 h264 aac
+Ready, idle, peak, idle minus ready (MiB): 1565.89 2076.11 7811.25 510.22
+All MP4 files byte-identical: True
+Reduction above ready (MiB): 3016.14

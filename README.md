@@ -1,3 +1,5 @@
+**[Current PR #11928 evidence at bb94a56bc](revisions/bb94a56bc/README.md)** · Cosmos3 and MAGI-2 memory, latency, outputs and focused tests after #13188.
+
 **[Updated evidence for PR #11928 at 3c334ce2f](revisions/3c334ce2f/README.md)** · Six H100 runs, original outputs and regression tests. The earlier B200 comparison follows below.
 
 # Evidence: release delivered diffusion outputs while the API server is idle

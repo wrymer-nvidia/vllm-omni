@@ -1,0 +1,3 @@
+eager-base ready, idle, peak, idle above ready (MiB): 1599.93 24066.53 39927.82 22466.59
+eager-head ready, idle, peak, idle above ready (MiB): 1599.22 1781.66 25063.36 182.44
+Reduction above ready (MiB): 22284.15

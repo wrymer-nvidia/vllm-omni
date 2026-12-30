@@ -1,0 +1,11 @@
+runs/eager-base warmup_0.mp4 451.411 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/eager-base measured_0.mp4 435.01 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/eager-head warmup_0.mp4 450.327 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 warmup_0.mp4 h264,1280,720,30/1,46.900000,1407
+runs/eager-head measured_0.mp4 437.913 db8c6f39c75353207564e86948c685ec4390d45e2116167b1d174759ac7b8466 measured_0.mp4 h264,1280,720,30/1,46.900000,1407
+Measured outputs identical: True
+eager-base done
+  ready, before the first request 1.65 | after each request +30s [24.61, 24.64] | idle end-3 24.64 | peak 35.23
+  sha ['db8c6f39c753', 'db8c6f39c753']
+eager-head done
+  ready, before the first request 1.64 | after each request +30s [1.8, 1.82] | idle end-3 1.82 | peak 23.37
+  sha ['db8c6f39c753', 'db8c6f39c753']

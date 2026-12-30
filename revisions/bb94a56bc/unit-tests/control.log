@@ -1,0 +1,364 @@
+/deps/pytest_asyncio/plugin.py:247: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session"
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+.....................................................FFF................ [ 13%]
+.................................................................F...... [ 26%]
+...........................................................FF........... [ 40%]
+........................................................................ [ 53%]
+........................................................................ [ 66%]
+........................................................................ [ 80%]
+........................................................................ [ 93%]
+..................................F                                      [100%]
+=================================== FAILURES ===================================
+_ test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7debafcdb4a0>
+kind = <AsyncOutputKind.OUTPUT_READY: 'output_ready'>, batched = False
+
+    @pytest.mark.parametrize(
+        ("kind", "batched"),
+        [
+            (AsyncOutputKind.OUTPUT_READY, False),
+            (AsyncOutputKind.OUTPUT_READY, True),
+            (AsyncOutputKind.CHUNK_READY, False),
+        ],
+    )
+    def test_result_pump_releases_delivered_output_while_idle(monkeypatch, kind, batched):
+        monkeypatch.setattr(executor_module, "unpack_diffusion_output_shm", _unpack_without_recording)
+        executor = _make_executor()
+        ready = executor.wait_output_ready("out-1")
+        payload = torch.zeros(2)
+        payload_ref = weakref.ref(payload)
+        output = DiffusionOutput(output=payload)
+        if batched:
+            executor._batch_split_map["out-1"] = {"out-1": "r0"}
+            output = _FakeBatchOutput({"r0": output})
+        pending = [AsyncDiffusionOutput(kind=kind, async_output_id="out-1", output=output)]
+        del payload, output
+        idle = threading.Event()
+    
+        def dequeue(timeout=None):
+            if pending:
+                return pending.pop()
+            idle.set()
+            executor._pump_stop.wait(0.01)
+            raise TimeoutError
+    
+        executor._result_mq.dequeue = dequeue
+        pump = threading.Thread(target=executor._result_pump, daemon=True)
+        pump.start()
+        try:
+            assert ready.result(timeout=2.0).output is payload_ref()
+            del ready
+            assert idle.wait(timeout=2.0)
+            gc.collect()
+>           assert payload_ref() is None
+E           AssertionError: assert tensor([0., 0.]) is None
+E            +  where tensor([0., 0.]) = <weakref at 0x7debae80cea0; to 'Tensor' at 0x7debae80d810>()
+
+tests/diffusion/test_result_pump.py:1170: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+_ test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7debaf9fc350>
+kind = <AsyncOutputKind.OUTPUT_READY: 'output_ready'>, batched = True
+
+    @pytest.mark.parametrize(
+        ("kind", "batched"),
+        [
+            (AsyncOutputKind.OUTPUT_READY, False),
+            (AsyncOutputKind.OUTPUT_READY, True),
+            (AsyncOutputKind.CHUNK_READY, False),
+        ],
+    )
+    def test_result_pump_releases_delivered_output_while_idle(monkeypatch, kind, batched):
+        monkeypatch.setattr(executor_module, "unpack_diffusion_output_shm", _unpack_without_recording)
+        executor = _make_executor()
+        ready = executor.wait_output_ready("out-1")
+        payload = torch.zeros(2)
+        payload_ref = weakref.ref(payload)
+        output = DiffusionOutput(output=payload)
+        if batched:
+            executor._batch_split_map["out-1"] = {"out-1": "r0"}
+            output = _FakeBatchOutput({"r0": output})
+        pending = [AsyncDiffusionOutput(kind=kind, async_output_id="out-1", output=output)]
+        del payload, output
+        idle = threading.Event()
+    
+        def dequeue(timeout=None):
+            if pending:
+                return pending.pop()
+            idle.set()
+            executor._pump_stop.wait(0.01)
+            raise TimeoutError
+    
+        executor._result_mq.dequeue = dequeue
+        pump = threading.Thread(target=executor._result_pump, daemon=True)
+        pump.start()
+        try:
+            assert ready.result(timeout=2.0).output is payload_ref()
+            del ready
+            assert idle.wait(timeout=2.0)
+            gc.collect()
+>           assert payload_ref() is None
+E           AssertionError: assert tensor([0., 0.]) is None
+E            +  where tensor([0., 0.]) = <weakref at 0x7debaf9d7060; to 'Tensor' at 0x7debaf9d7c00>()
+
+tests/diffusion/test_result_pump.py:1170: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+_ test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7debafcdb830>
+kind = <AsyncOutputKind.CHUNK_READY: 'chunk_ready'>, batched = False
+
+    @pytest.mark.parametrize(
+        ("kind", "batched"),
+        [
+            (AsyncOutputKind.OUTPUT_READY, False),
+            (AsyncOutputKind.OUTPUT_READY, True),
+            (AsyncOutputKind.CHUNK_READY, False),
+        ],
+    )
+    def test_result_pump_releases_delivered_output_while_idle(monkeypatch, kind, batched):
+        monkeypatch.setattr(executor_module, "unpack_diffusion_output_shm", _unpack_without_recording)
+        executor = _make_executor()
+        ready = executor.wait_output_ready("out-1")
+        payload = torch.zeros(2)
+        payload_ref = weakref.ref(payload)
+        output = DiffusionOutput(output=payload)
+        if batched:
+            executor._batch_split_map["out-1"] = {"out-1": "r0"}
+            output = _FakeBatchOutput({"r0": output})
+        pending = [AsyncDiffusionOutput(kind=kind, async_output_id="out-1", output=output)]
+        del payload, output
+        idle = threading.Event()
+    
+        def dequeue(timeout=None):
+            if pending:
+                return pending.pop()
+            idle.set()
+            executor._pump_stop.wait(0.01)
+            raise TimeoutError
+    
+        executor._result_mq.dequeue = dequeue
+        pump = threading.Thread(target=executor._result_pump, daemon=True)
+        pump.start()
+        try:
+            assert ready.result(timeout=2.0).output is payload_ref()
+            del ready
+            assert idle.wait(timeout=2.0)
+            gc.collect()
+>           assert payload_ref() is None
+E           AssertionError: assert tensor([0., 0.]) is None
+E            +  where tensor([0., 0.]) = <weakref at 0x7decdbf08180; to 'Tensor' at 0x7dece494be80>()
+
+tests/diffusion/test_result_pump.py:1170: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+_______ test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle _______
+
+    def test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle():
+        from collections import OrderedDict
+    
+        from vllm_omni.diffusion.data import AsyncDiffusionOutput, AsyncOutputKind
+    
+        executor = object.__new__(ray_module.RayDiffusionExecutor)
+        executor._closed = False
+        executor._chunk_ready_handler = None
+        executor._futures_lock = threading.RLock()
+        executor._output_futures = {}
+        executor._completed_outputs = {}
+        executor._dropped_output_ids = OrderedDict()
+        executor._chunk_pump_stop = threading.Event()
+        payload = torch.zeros(3)
+        payload_ref = weakref.ref(payload)
+        pending = [
+            AsyncDiffusionOutput(
+                kind=AsyncOutputKind.CHUNK_READY,
+                async_output_id="ray-chunk",
+                output=DiffusionOutput(finished=False, chunk_index=0, output=payload, async_output_id="ray-chunk"),
+                request_id="req",
+                chunk_index=0,
+            )
+        ]
+        del payload
+        idle = threading.Event()
+        empty_exc = ray_module.RayQueueEmpty or TimeoutError
+    
+        def get(block=True, timeout=None):
+            if pending:
+                return pending.pop()
+            idle.set()
+            executor._chunk_pump_stop.wait(0.01)
+            raise empty_exc
+    
+        executor._chunk_queue = SimpleNamespace(get=get)
+        pump = threading.Thread(target=executor._chunk_pump, daemon=True)
+        pump.start()
+        try:
+            assert idle.wait(timeout=2.0)
+            ready = executor.wait_output_ready("ray-chunk")
+            assert ready.result(timeout=2.0).output is payload_ref()
+            del ready
+            gc.collect()
+>           assert payload_ref() is None
+E           AssertionError: assert tensor([0., 0., 0.]) is None
+E            +  where tensor([0., 0., 0.]) = <weakref at 0x7debae7109a0; to 'Tensor' at 0x7debae710960>()
+
+tests/diffusion/test_ray_executor.py:815: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+________ test_delivered_diffusion_output_is_released_while_idle[legacy] ________
+
+orchestrator_factory = <function orchestrator_factory.<locals>._factory at 0x7debae7aed40>
+
+    @pytest.mark.asyncio
+    async def test_delivered_diffusion_output_is_released_while_idle(orchestrator_factory) -> None:
+        stage0 = FakeStageClient(stage_type="diffusion", final_output=True, final_output_type="image")
+        orchestrator_fixture = orchestrator_factory([stage0])
+    
+        try:
+            await _enqueue_add_request(
+                orchestrator_fixture,
+                request_id="req-release",
+                prompt={"prompt": "draw a cat"},
+                original_prompt={"prompt": "draw a cat"},
+                sampling_params_list=[OmniDiffusionSamplingParams()],
+                final_stage_id=0,
+            )
+            await _wait_for(lambda: len(stage0.add_request_calls) == 1)
+            stage0.push_diffusion_output(
+                OmniRequestOutput.from_diffusion(
+                    request_id="req-release",
+                    images=[],
+                    final_output_type="image",
+                )
+            )
+    
+            output_msg = await _get_output_message(orchestrator_fixture)
+            output_ref = weakref.ref(output_msg.engine_outputs)
+            del output_msg
+    
+            def released() -> bool:
+                gc.collect()
+                return output_ref() is None
+    
+>           await _wait_for(released)
+
+tests/engine/test_orchestrator.py:1349: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+predicate = <function test_delivered_diffusion_output_is_released_while_idle.<locals>.released at 0x7debae7adc60>
+timeout = 2.0
+
+    async def _wait_for(predicate, *, timeout: float = 2.0) -> None:
+        deadline = time.monotonic() + timeout
+        while not predicate():
+            if time.monotonic() >= deadline:
+>               raise AssertionError("Timed out waiting for predicate")
+E               AssertionError: Timed out waiting for predicate
+
+tests/engine/test_orchestrator.py:570: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_delivered_diffusion_output_is_released_while_idle[legacy]
+_____ test_delivered_diffusion_output_is_released_while_idle[event-driven] _____
+
+orchestrator_factory = <function orchestrator_factory.<locals>._factory at 0x7debae7d9c60>
+
+    @pytest.mark.asyncio
+    async def test_delivered_diffusion_output_is_released_while_idle(orchestrator_factory) -> None:
+        stage0 = FakeStageClient(stage_type="diffusion", final_output=True, final_output_type="image")
+        orchestrator_fixture = orchestrator_factory([stage0])
+    
+        try:
+            await _enqueue_add_request(
+                orchestrator_fixture,
+                request_id="req-release",
+                prompt={"prompt": "draw a cat"},
+                original_prompt={"prompt": "draw a cat"},
+                sampling_params_list=[OmniDiffusionSamplingParams()],
+                final_stage_id=0,
+            )
+            await _wait_for(lambda: len(stage0.add_request_calls) == 1)
+            stage0.push_diffusion_output(
+                OmniRequestOutput.from_diffusion(
+                    request_id="req-release",
+                    images=[],
+                    final_output_type="image",
+                )
+            )
+    
+            output_msg = await _get_output_message(orchestrator_fixture)
+            output_ref = weakref.ref(output_msg.engine_outputs)
+            del output_msg
+    
+            def released() -> bool:
+                gc.collect()
+                return output_ref() is None
+    
+>           await _wait_for(released)
+
+tests/engine/test_orchestrator.py:1349: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+predicate = <function test_delivered_diffusion_output_is_released_while_idle.<locals>.released at 0x7debae7daac0>
+timeout = 2.0
+
+    async def _wait_for(predicate, *, timeout: float = 2.0) -> None:
+        deadline = time.monotonic() + timeout
+        while not predicate():
+            if time.monotonic() >= deadline:
+>               raise AssertionError("Timed out waiting for predicate")
+E               AssertionError: Timed out waiting for predicate
+
+tests/engine/test_orchestrator.py:570: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_delivered_diffusion_output_is_released_while_idle[event-driven]
+____________ test_routed_message_is_released_while_the_loop_is_idle ____________
+
+mocker = <pytest_mock.plugin.MockerFixture object at 0x7debafb03bf0>
+
+    @pytest.mark.asyncio
+    async def test_routed_message_is_released_while_the_loop_is_idle(mocker):
+        message = _Message()
+        message_ref = weakref.ref(message)
+        batches = [[message], []]
+        del message
+        idle = asyncio.Event()
+    
+        async def get_outputs_async(**kwargs):
+            if batches:
+                return batches.pop(0)
+            idle.set()
+            await asyncio.Future()
+    
+        frontend = async_omni_base.AsyncOmniBase.__new__(async_omni_base.AsyncOmniBase)
+        frontend.engine = mocker.Mock(get_outputs_async=get_outputs_async)
+        frontend._initialize_async_frontend()
+        frontend._route_engine_message = lambda msg: True
+        frontend.request_states = {}
+        async_omni_base.AsyncOmniBase._final_output_handler(frontend)
+        task = frontend.final_output_task
+        try:
+            await asyncio.wait_for(idle.wait(), timeout=2.0)
+            gc.collect()
+>           assert message_ref() is None
+E           AssertionError: assert <test_async_omni_output_fairness._Message object at 0x7debafb03950> is None
+E            +  where <test_async_omni_output_fairness._Message object at 0x7debafb03950> = <weakref at 0x7debad47b420; to '_Message' at 0x7debafb03950>()
+
+tests/entrypoints/test_async_omni_output_fairness.py:88: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_routed_message_is_released_while_the_loop_is_idle
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-False]
+FAILED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.OUTPUT_READY-True]
+FAILED tests/diffusion/test_result_pump.py::test_result_pump_releases_delivered_output_while_idle[AsyncOutputKind.CHUNK_READY-False]
+FAILED tests/diffusion/test_ray_executor.py::test_ray_executor_chunk_pump_releases_delivered_chunk_while_idle
+FAILED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[legacy]
+FAILED tests/engine/test_orchestrator.py::test_delivered_diffusion_output_is_released_while_idle[event-driven]
+FAILED tests/entrypoints/test_async_omni_output_fairness.py::test_routed_message_is_released_while_the_loop_is_idle
+7 failed, 532 passed, 22 warnings in 21.96s

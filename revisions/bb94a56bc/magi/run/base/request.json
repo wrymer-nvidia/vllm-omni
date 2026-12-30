@@ -1,0 +1,10 @@
+{
+ "prompt": "A red fox walks through fresh snow while wind moves the pine branches. Only wind and footsteps are audible.",
+ "seconds": 10,
+ "size": "448x256",
+ "num_frames": 125,
+ "fps": 12.5,
+ "num_inference_steps": 4,
+ "seed": 42,
+ "extra_params": "{\"resolution\": \"272p\"}"
+}
